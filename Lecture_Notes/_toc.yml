@@ -24,6 +24,11 @@ parts:
           - file: ch03/05-cauchy-criterion
           - file: ch03/06-properly-divergent
           - file: ch03/07-infinite-series
+      - file: ch04/00-overview
+        sections:
+          - file: ch04/01-limits-of-functions
+          - file: ch04/02-limit-theorems
+          - file: ch04/03-extensions-of-limit
   - caption: "Appendices"
     chapters:
       - file: appendices/bibliography

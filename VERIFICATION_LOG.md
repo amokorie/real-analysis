@@ -30,3 +30,8 @@ Items the instructor may want to check. "Verified" means read in the source duri
 | 3.7 | Sum of 1/n^2 = pi^2/6 (Euler) | From memory; numerically consistent in s3_7_series.py |
 | 3.3 | e is irrational (Challenge 17) | From memory (standard) |
 | Ch. 3 | Interpretation: S&P 500 (named in the course plan for §3.5–3.7) replaced by CPI because FRED marks SP500 as copyrighted | Please confirm |
+| 4.1–4.3 | B&S 4e §4.1 pp. 103–111, §4.2 111–116, §4.3 116–123 | Section headings verified in PDF text; page ranges from the TOC |
+| 4.1–4.3 | D&D §5.1 pp. 108–114 (Def. 5.1.1), §5.2 pp. 114–120 (Defs. 5.2.3, 5.2.5), §5.3 pp. 120–124 | Verified in PDF text |
+| 4.2 | Area inequality cos x <= sin(x)/x <= 1 and lim cos x = 1 taken from calculus | Stated as assumed facts in the text |
+| 4.2 | Seasonal model is a least-squares fit chosen for teaching (not a NOAA product) | Interpretation |
+| 4.3 | Regression discontinuity description | From memory (general description) |
