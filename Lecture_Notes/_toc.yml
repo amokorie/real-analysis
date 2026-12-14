@@ -29,6 +29,14 @@ parts:
           - file: ch04/01-limits-of-functions
           - file: ch04/02-limit-theorems
           - file: ch04/03-extensions-of-limit
+      - file: ch05/00-overview
+        sections:
+          - file: ch05/01-continuous-functions
+          - file: ch05/02-combinations-of-continuous-functions
+          - file: ch05/03-continuous-functions-on-intervals
+          - file: ch05/04-uniform-continuity
+          - file: ch05/05-continuity-and-gauges
+          - file: ch05/06-monotone-and-inverse-functions
   - caption: "Appendices"
     chapters:
       - file: appendices/bibliography

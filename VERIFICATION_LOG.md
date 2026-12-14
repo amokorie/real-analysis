@@ -35,3 +35,10 @@ Items the instructor may want to check. "Verified" means read in the source duri
 | 4.2 | Area inequality cos x <= sin(x)/x <= 1 and lim cos x = 1 taken from calculus | Stated as assumed facts in the text |
 | 4.2 | Seasonal model is a least-squares fit chosen for teaching (not a NOAA product) | Interpretation |
 | 4.3 | Regression discontinuity description | From memory (general description) |
+| 5.1–5.6 | B&S 4e §5.1 pp. 125–130, §5.2 130–134, §5.3 134–141, §5.4 141–149, §5.5 149–153, §5.6 153–160 | Section headings verified in PDF text; page ranges from the TOC |
+| 5.1–5.6 | D&D §5.1–5.2 pp. 108–120, §5.3 pp. 120–124, §5.4 pp. 124–127 (EVT 5.4.4), §5.5 pp. 127–133 (Prop. 5.5.4), §5.6 pp. 133–135, §5.7 pp. 135–140 (Thms 5.7.5, 5.7.6), §4.4 pp. 101–107 | Verified in PDF text (page ranges from the TOC) |
+| 5.5 | Statement that D&D has no section on gauges | From the D&D table of contents |
+| 5.2 | Degree-day definition (base 65 F) and Jensen's inequality remark | From memory (standard definitions) |
+| 5.4 | Weierstrass Approximation Theorem; Lipschitz robustness remark in ML | From memory |
+| 5.5 | Henstock–Kurzweil integral mention | From memory |
+| 5.2–5.6 | Seasonal models, interpolation and the "first time" convention for inverses are teaching choices | Interpretation |
