@@ -1,0 +1,7 @@
+jupyter-book>=1.0,<2
+sphinx-proof
+pandas
+openpyxl
+matplotlib
+numpy
+sympy

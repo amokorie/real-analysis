@@ -1,0 +1,1880 @@
+<?xml version="1.0"?>
+<page>
+<platform>prod</platform>
+<title>Linked Birth / Infant Death Records, 2007-2024 Results Form</title>
+<default-map/>
+<agreement-signed>true</agreement-signed>
+<dataset code="D69" label="Linked Birth / Infant Death Records, 2007-2024" family="LBD" validatorFamily="" totals="true" vintage="2024" suppress-counts="true" suppress-zeros="true" agreement-required="true">
+	<variable groupby-heading="Maternal residence"/>
+	<variable code="D69.V19" label="Census Regions" type="display-label-code,hier1,related,use-finder" display-code="T-Last" use-finder="true">
+		<other-param-control code="O_location" value="D69.V19"/>
+		<hier-level code="D69.V19-level1" level="1" label="Census Region" type="geo=region-cens"/>
+		<hier-level code="D69.V19-level2" level="2" label="Census Division" type="geo=division-cens,valuesvary"/>
+		<hier-level code="D69.V19-level3" level="3" label="State" type="geo=state,valuesvary,alias=D69.V10-level1"/>
+		<hier-level code="D69.V19-level4" level="4" label="County" type="geo=county,valuesvary,alias=D69.V10-level2"/>
+	</variable>
+	<variable code="D69.V26" label="HHS Regions" type="display-label-code,hier1,related,use-finder" display-code="T-Last" use-finder="true">
+		<other-param-control code="O_location" value="D69.V26"/>
+		<hier-level code="D69.V26-level1" level="1" label="HHS Region" type="geo=region-hhs"/>
+		<hier-level code="D69.V26-level2" level="2" label="State" type="geo=state,valuesvary,alias=D69.V10-level1"/>
+		<hier-level code="D69.V26-level3" level="3" label="County" type="geo=county,valuesvary,alias=D69.V10-level2"/>
+	</variable>
+	<variable code="D69.V10" label="States" type="display-label-code,hier1,related,use-finder" display-code="T-Last" use-finder="true">
+		<other-param-control code="O_location" value="D69.V10"/>
+		<hier-level code="D69.V10-level1" level="1" label="State" type="geo=state,mapvar=D69.V19-level3"/>
+		<hier-level code="D69.V10-level2" level="2" label="County" type="geo=county,valuesvary,mapvar=D69.V19-level4"/>
+	</variable>
+	<variable groupby-heading="endgroup"/>
+	<variable groupby-heading="Maternal characteristics"/>
+	<variable code="D69.V4" label="Mother's Bridged Race/Hispanic Origin" type="" display-code="F" use-finder="false">
+		<value code="2148-5" label="Mexican"/>
+		<value code="2180-8" label="Puerto Rican"/>
+		<value code="2182-4" label="Cuban"/>
+		<value code="4" label="Central or South American"/>
+		<value code="5" label="Other and Unknown Hispanic"/>
+		<value code="6" label="Non-Hispanic White"/>
+		<value code="7" label="Non-Hispanic Black"/>
+		<value code="8" label="Non-Hispanic other races"/>
+		<value code="9" label="Origin unknown or not stated"/>
+		<value code="10" label="Not Available"/>
+		<value code="100" label="Not Reported"/>
+	</variable>
+	<variable code="D69.V2" label="Mother's Bridged Race" type="" display-code="F" use-finder="false">
+		<value code="1002-5" label="American Indian or Alaska Native"/>
+		<value code="A-PI" label="Asian or Pacific Islander"/>
+		<value code="2054-5" label="Black or African American"/>
+		<value code="2106-3" label="White"/>
+		<value code="100" label="Not Reported"/>
+	</variable>
+	<variable code="D69.V42" label="Mother's Single Race" type="" display-code="F" use-finder="false">
+		<value code="1002-5" label="American Indian or Alaska Native"/>
+		<value code="A" label="Asian"/>
+		<value code="2054-5" label="Black or African American"/>
+		<value code="NHOPI" label="Native Hawaiian or Other Pacific Islander"/>
+		<value code="2106-3" label="White"/>
+		<value code="M" label="More than one race"/>
+		<value code="UNK" label="Unknown or Not Stated"/>
+		<value code="NA" label="Not Available"/>
+		<value code="NR" label="Not Reported"/>
+	</variable>
+	<variable code="D69.V11" label="Mother's Marital Status" type="" display-code="F" use-finder="false">
+		<value code="1" label="Married"/>
+		<value code="2" label="Unmarried"/>
+		<value code="9" label="Unknown or Not Stated"/>
+		<value code="NR" label="Not Reported"/>
+	</variable>
+	<variable code="D69.V1" label="Age of Mother" type="" display-code="F" use-finder="false">
+		<value code="15" label="Under 15 years"/>
+		<value code="15-19" label="15-19 years"/>
+		<value code="20-24" label="20-24 years"/>
+		<value code="25-29" label="25-29 years"/>
+		<value code="30-34" label="30-34 years"/>
+		<value code="35-39" label="35-39 years"/>
+		<value code="40-44" label="40-44 years"/>
+		<value code="45-49" label="45-49 years"/>
+		<value code="50+" label="50 years and over"/>
+	</variable>
+	<variable code="D69.V5" label="Mother's Education" type="" display-code="F" use-finder="false">
+		<value code="1" label="8th grade or less"/>
+		<value code="2" label="9th through 12th grade with no diploma"/>
+		<value code="3" label="High school graduate or GED completed"/>
+		<value code="4" label="Some college credit, but not a degree"/>
+		<value code="5" label="Associate degree (AA, AS)"/>
+		<value code="6" label="Bachelor's degree (BA, AB, BS)"/>
+		<value code="7" label="Master's degree (MA, MS, MEng, MEd, MSW, MBA)"/>
+		<value code="8" label="Doctorate (PhD, EdD) or Professional Degree (MD, DDS, DVM, LLB, JD)"/>
+		<value code="Unk" label="Unknown or Not Stated"/>
+		<value code="Exc" label="Excluded"/>
+		<value code="NR" label="Not Reported"/>
+	</variable>
+	<variable groupby-heading="endgroup"/>
+	<variable groupby-heading="Birth characteristics"/>
+	<variable code="D69.V24" label="LMP Gestational Age 11" type="" display-code="F" use-finder="false">
+		<other-param-control code="O_gestation" value="D69.V24"/>
+		<value code="01" label="Under 20 weeks"/>
+		<value code="02" label="20-27 weeks"/>
+		<value code="03" label="28-31 weeks"/>
+		<value code="04" label="32-33 weeks"/>
+		<value code="05" label="34-36 weeks"/>
+		<value code="06" label="37-38 weeks"/>
+		<value code="07" label="39 weeks"/>
+		<value code="08" label="40 weeks"/>
+		<value code="09" label="41 weeks"/>
+		<value code="10" label="42 weeks or more"/>
+		<value code="11" label="Unknown or Not Stated"/>
+	</variable>
+	<variable code="D69.V6" label="LMP Gestational Age 10" type="" display-code="F" use-finder="false">
+		<other-param-control code="O_gestation" value="D69.V6"/>
+		<value code="01" label="Under 20 weeks"/>
+		<value code="02" label="20 - 27 weeks"/>
+		<value code="03" label="28 - 31 weeks"/>
+		<value code="04" label="32 - 35 weeks"/>
+		<value code="05" label="36 weeks"/>
+		<value code="06" label="37 - 39 weeks"/>
+		<value code="07" label="40 weeks"/>
+		<value code="08" label="41 weeks"/>
+		<value code="09" label="42 weeks or more"/>
+		<value code="10" label="Unknown or Not Stated"/>
+	</variable>
+	<variable code="D69.V25" label="LMP Gestational Age Weekly" type="" display-code="F" use-finder="false">
+		<other-param-control code="O_gestation" value="D69.V25"/>
+		<value code="17" label="17 weeks"/>
+		<value code="18" label="18 weeks"/>
+		<value code="19" label="19 weeks"/>
+		<value code="20" label="20 weeks"/>
+		<value code="21" label="21 weeks"/>
+		<value code="22" label="22 weeks"/>
+		<value code="23" label="23 weeks"/>
+		<value code="24" label="24 weeks"/>
+		<value code="25" label="25 weeks"/>
+		<value code="26" label="26 weeks"/>
+		<value code="27" label="27 weeks"/>
+		<value code="28" label="28 weeks"/>
+		<value code="29" label="29 weeks"/>
+		<value code="30" label="30 weeks"/>
+		<value code="31" label="31 weeks"/>
+		<value code="32" label="32 weeks"/>
+		<value code="33" label="33 weeks"/>
+		<value code="34" label="34 weeks"/>
+		<value code="35" label="35 weeks"/>
+		<value code="36" label="36 weeks"/>
+		<value code="37" label="37 weeks"/>
+		<value code="38" label="38 weeks"/>
+		<value code="39" label="39 weeks"/>
+		<value code="40" label="40 weeks"/>
+		<value code="41" label="41 weeks"/>
+		<value code="42" label="42 weeks"/>
+		<value code="43" label="43 weeks"/>
+		<value code="44" label="44 weeks"/>
+		<value code="45" label="45 weeks"/>
+		<value code="46" label="46 weeks"/>
+		<value code="47" label="47 weeks"/>
+		<value code="99" label="Unknown or Not Stated"/>
+	</variable>
+	<variable code="D69.V31" label="OE Gestational Age 11" type="" display-code="F" use-finder="false">
+		<other-param-control code="O_oe_gestation" value="D69.V31"/>
+		<value code="01" label="Under 20 weeks"/>
+		<value code="02" label="20-27 weeks"/>
+		<value code="03" label="28-31 weeks"/>
+		<value code="04" label="32-33 weeks"/>
+		<value code="05" label="34-36 weeks"/>
+		<value code="06" label="37-38 weeks"/>
+		<value code="07" label="39 weeks"/>
+		<value code="08" label="40 weeks"/>
+		<value code="09" label="41 weeks"/>
+		<value code="10" label="42 or more weeks"/>
+		<value code="11" label="Unknown"/>
+		<value code="NA" label="Not Available"/>
+	</variable>
+	<variable code="D69.V30" label="OE Gestational Age 10" type="" display-code="F" use-finder="false">
+		<other-param-control code="O_oe_gestation" value="D69.V30"/>
+		<value code="01" label="Under 20 weeks"/>
+		<value code="02" label="20 - 27 weeks"/>
+		<value code="03" label="28 - 31 weeks"/>
+		<value code="04" label="32 - 35 weeks"/>
+		<value code="05" label="36 weeks"/>
+		<value code="06" label="37 - 39 weeks"/>
+		<value code="07" label="40 weeks"/>
+		<value code="08" label="41 weeks"/>
+		<value code="09" label="42 weeks or more"/>
+		<value code="10" label="Unknown"/>
+		<value code="NA" label="Not Available"/>
+	</variable>
+	<variable code="D69.V32" label="OE Gestational Age Weekly" type="" display-code="F" use-finder="false">
+		<other-param-control code="O_oe_gestation" value="D69.V32"/>
+		<value code="17" label="17 weeks"/>
+		<value code="18" label="18 weeks"/>
+		<value code="19" label="19 weeks"/>
+		<value code="20" label="20 weeks"/>
+		<value code="21" label="21 weeks"/>
+		<value code="22" label="22 weeks"/>
+		<value code="23" label="23 weeks"/>
+		<value code="24" label="24 weeks"/>
+		<value code="25" label="25 weeks"/>
+		<value code="26" label="26 weeks"/>
+		<value code="27" label="27 weeks"/>
+		<value code="28" label="28 weeks"/>
+		<value code="29" label="29 weeks"/>
+		<value code="30" label="30 weeks"/>
+		<value code="31" label="31 weeks"/>
+		<value code="32" label="32 weeks"/>
+		<value code="33" label="33 weeks"/>
+		<value code="34" label="34 weeks"/>
+		<value code="35" label="35 weeks"/>
+		<value code="36" label="36 weeks"/>
+		<value code="37" label="37 weeks"/>
+		<value code="38" label="38 weeks"/>
+		<value code="39" label="39 weeks"/>
+		<value code="40" label="40 weeks"/>
+		<value code="41" label="41 weeks"/>
+		<value code="42" label="42 weeks"/>
+		<value code="43" label="43 weeks"/>
+		<value code="44" label="44 weeks"/>
+		<value code="45" label="45 weeks"/>
+		<value code="46" label="46 weeks"/>
+		<value code="47" label="47 weeks"/>
+		<value code="99" label="Unknown"/>
+		<value code="NA" label="Not Available"/>
+	</variable>
+	<variable code="D69.V7" label="Month Prenatal Care Began" type="" display-code="F" use-finder="false">
+		<value code="00" label="No prenatal care"/>
+		<value code="01" label="1st month"/>
+		<value code="02" label="2nd month"/>
+		<value code="03" label="3rd month"/>
+		<value code="04" label="4th month"/>
+		<value code="05" label="5th month"/>
+		<value code="06" label="6th month"/>
+		<value code="07" label="7th month"/>
+		<value code="08" label="8th month"/>
+		<value code="09" label="9th month"/>
+		<value code="10" label="10th month"/>
+		<value code="99" label="Unknown or Not Stated"/>
+		<value code="98" label="Not Reported"/>
+	</variable>
+	<variable code="D69.V8" label="Birth Weight" type="" display-code="F" use-finder="false">
+		<value code="01" label="499 grams or less"/>
+		<value code="02" label="500 - 999 grams"/>
+		<value code="03" label="1000 - 1499 grams"/>
+		<value code="04" label="1500 - 1999 grams"/>
+		<value code="05" label="2000 - 2499 grams"/>
+		<value code="06" label="2500 - 2999 grams"/>
+		<value code="07" label="3000 - 3499 grams"/>
+		<value code="08" label="3500 - 3999 grams"/>
+		<value code="09" label="4000 - 4499 grams"/>
+		<value code="10" label="4500 - 4999 grams"/>
+		<value code="11" label="5000 - 8165 grams"/>
+		<value code="12" label="Unknown or Not Stated"/>
+	</variable>
+	<variable code="D69.V15" label="Plurality or Multiple Birth" type="" display-code="F" use-finder="false">
+		<value code="1" label="Single"/>
+		<value code="2" label="Twin"/>
+		<value code="3" label="Triplet or higher"/>
+	</variable>
+	<variable code="D69.V12" label="Live Birth Order" type="" display-code="F" use-finder="false">
+		<value code="01" label="1st child born alive to mother"/>
+		<value code="02" label="2nd child born alive to mother"/>
+		<value code="03" label="3rd child born alive to mother"/>
+		<value code="04" label="4th child born alive to mother"/>
+		<value code="05" label="5th child born alive to mother"/>
+		<value code="06" label="6th child and over born alive to mother"/>
+		<value code="99" label="Unknown or not stated"/>
+	</variable>
+	<variable code="D69.V21" label="Birthplace" type="" display-code="F" use-finder="false">
+		<value code="1" label="In Hospital"/>
+		<value code="2" label="Not in Hospital"/>
+		<value code="3" label="Unknown or Not Stated"/>
+		<value code="100" label="Not Reported"/>
+	</variable>
+	<variable code="D69.V22" label="Delivery Method" type="" display-code="F" use-finder="false">
+		<value code="1" label="Vaginal"/>
+		<value code="2" label="Cesarean"/>
+		<value code="9" label="Unknown or Not Stated"/>
+	</variable>
+	<variable code="D69.V20" label="Medical Attendant" type="" display-code="F" use-finder="false">
+		<value code="1" label="Doctor of Medicine(MD)"/>
+		<value code="2" label="Doctor of Osteopathy(DO)"/>
+		<value code="3" label="Certified Nurse Midwife(CNM/CM)"/>
+		<value code="4" label="Other Midwife"/>
+		<value code="5" label="Other"/>
+		<value code="9" label="Unknown or not stated"/>
+		<value code="100" label="Not Reported"/>
+	</variable>
+	<variable groupby-heading="endgroup"/>
+	<variable groupby-heading="Cause of infant death"/>
+	<variable code="D69.V29" label="15 Leading Causes of Death (Infants)" type="noselect" display-code="F" use-finder="false">
+		<value code="GR130-003" label="#Diarrhea and gastroenteritis of infectious origin (A09)"/>
+		<value code="GR130-004" label="#Tuberculosis (A16-A19)"/>
+		<value code="GR130-005" label="#Tetanus (A33,A35)"/>
+		<value code="GR130-006" label="#Diphtheria (A36)"/>
+		<value code="GR130-007" label="#Whooping cough (A37)"/>
+		<value code="GR130-008" label="#Meningococcal infection (A39)"/>
+		<value code="GR130-009" label="#Septicemia (A40-A41)"/>
+		<value code="GR130-010" label="#Congenital syphilis (A50)"/>
+		<value code="GR130-011" label="#Gonococcal infection (A54)"/>
+		<value code="GR130-013" label="#Acute poliomyelitis (A80)"/>
+		<value code="GR130-014" label="#Varicella (chickenpox) (B01)"/>
+		<value code="GR130-015" label="#Measles (B05)"/>
+		<value code="GR130-016" label="#Human immunodeficiency virus (HIV) disease (B20-B24)"/>
+		<value code="GR130-017" label="#Mumps (B26)"/>
+		<value code="GR130-019" label="#Candidiasis (B37)"/>
+		<value code="GR130-020" label="#Malaria (B50-B54)"/>
+		<value code="GR130-021" label="#Pneumocystosis (B59)"/>
+		<value code="GR130-024" label="#Malignant neoplasms (C00-C97)"/>
+		<value code="GR130-028" label="#In situ neoplasms, benign neoplasms and neoplasms of uncertain or unknown behavior (D00-D48)"/>
+		<value code="GR130-029" label="#Diseases of the blood and blood-forming organs and certain disorders involving the immune mechanism (D50-D89)"/>
+		<value code="GR130-034" label="#Short stature, not elsewhere classified (E34.3)"/>
+		<value code="GR130-035" label="#Nutritional deficiencies (E40-E64)"/>
+		<value code="GR130-036" label="#Cystic fibrosis (E84)"/>
+		<value code="GR130-037" label="#Volume depletion, disorders of fluid, electrolyte and acid-base balance (E86-E87)"/>
+		<value code="GR130-040" label="#Meningitis (G00,G03)"/>
+		<value code="GR130-041" label="#Infantile spinal muscular atrophy, type I (Werdnig-Hoffman) (G12.0)"/>
+		<value code="GR130-042" label="#Infantile cerebral palsy (G80)"/>
+		<value code="GR130-043" label="#Anoxic brain damage, not elsewhere classified (G93.1)"/>
+		<value code="GR130-045" label="#Diseases of the ear and mastoid process (H60-H93)"/>
+		<value code="GR130-046" label="#Diseases of the circulatory system (I00-I99)"/>
+		<value code="GR130-054" label="#Acute upper respiratory infections (J00-J06)"/>
+		<value code="GR130-055" label="#Influenza and pneumonia (J09-J18)"/>
+		<value code="GR130-058" label="#Acute bronchitis and acute bronchiolitis (J20-J21)"/>
+		<value code="GR130-059" label="#Bronchitis, chronic and unspecified (J40-J42)"/>
+		<value code="GR130-060" label="#Asthma (J45-J46)"/>
+		<value code="GR130-061" label="#Pneumonitis due to solids and liquids (J69)"/>
+		<value code="GR130-064" label="#Gastritis, duodenitis, and noninfective enteritis and colitis (K29,K50-K55)"/>
+		<value code="GR130-065" label="#Hernia of abdominal cavity and intestinal obstruction without hernia (K40-K46,K56)"/>
+		<value code="GR130-068" label="#Renal failure and other disorders of kidney (N17-N19,N25,N27)"/>
+		<value code="GR130-072" label="#Newborn affected by maternal hypertensive disorders (P00.0)"/>
+		<value code="GR130-073" label="#Newborn affected by other maternal conditions which may be unrelated to present pregnancy (P00.1-P00.9)"/>
+		<value code="GR130-074" label="#Newborn affected by maternal complications of pregnancy (P01)"/>
+		<value code="GR130-079" label="#Newborn affected by complications of placenta, cord and membranes (P02)"/>
+		<value code="GR130-084" label="#Newborn affected by other complications of labor and delivery (P03)"/>
+		<value code="GR130-085" label="#Newborn affected by noxious influences transmitted via placenta or breast milk (P04)"/>
+		<value code="GR130-087" label="#Slow fetal growth and fetal malnutrition (P05)"/>
+		<value code="GR130-088" label="#Disorders related to short gestation and low birth weight, not elsewhere classified (P07)"/>
+		<value code="GR130-091" label="#Disorders related to long gestation and high birth weight (P08)"/>
+		<value code="GR130-092" label="#Birth trauma (P10-P15)"/>
+		<value code="GR130-093" label="#Intrauterine hypoxia and birth asphyxia (P20-P21)"/>
+		<value code="GR130-096" label="#Respiratory distress of newborn (P22)"/>
+		<value code="GR130-098" label="#Congenital pneumonia (P23)"/>
+		<value code="GR130-099" label="#Neonatal aspiration syndromes (P24)"/>
+		<value code="GR130-100" label="#Interstitial emphysema and related conditions originating in the perinatal period (P25)"/>
+		<value code="GR130-101" label="#Pulmonary hemorrhage originating in the perinatal period (P26)"/>
+		<value code="GR130-102" label="#Chronic respiratory disease originating in the perinatal period (P27)"/>
+		<value code="GR130-103" label="#Atelectasis (P28.0-P28.1)"/>
+		<value code="GR130-106" label="#Bacterial sepsis of newborn (P36)"/>
+		<value code="GR130-107" label="#Omphalitis of newborn with or without mild hemorrhage (P38)"/>
+		<value code="GR130-110" label="#Neonatal hemorrhage (P50-P52,P54)"/>
+		<value code="GR130-111" label="#Hemorrhagic disease of newborn (P53)"/>
+		<value code="GR130-112" label="#Hemolytic disease of newborn due to isoimmunization and other perinatal jaundice (P55-P59)"/>
+		<value code="GR130-113" label="#Hematological disorders (P60-P61)"/>
+		<value code="GR130-114" label="#Syndrome of infant of a diabetic mother and neonatal diabetes mellitus (P70.0-P70.2)"/>
+		<value code="GR130-115" label="#Necrotizing enterocolitis of newborn (P77)"/>
+		<value code="GR130-116" label="#Hydrops fetalis not due to hemolytic disease (P83.2)"/>
+		<value code="GR130-118" label="#Congenital malformations, deformations and chromosomal abnormalities (Q00-Q99)"/>
+		<value code="GR130-135" label="#Sudden infant death syndrome (R95)"/>
+		<value code="GR130-139" label="#Accidents (unintentional injuries) (V01-X59)"/>
+		<value code="GR130-152" label="#Assault (homicide) (*U01,X85-Y09)"/>
+		<value code="GR130-157" label="#Complications of medical and surgical care (Y40-Y84)"/>
+		<value code="GR130-999" label="All causes not in the Leading Cause List (Infants)"/>
+	</variable>
+	<variable code="D69.V16" label="ICD-10 Codes" type="display-code-label,hier1,select-values=D69.V17,use-finder" display-code="T-First" use-finder="true">
+		<other-param-control code="O_icd" value="D69.V16"/>
+		<hier-level code="D69.V16-level1" level="1" label="ICD Chapter" type=""/>
+		<hier-level code="D69.V16-level2" level="2" label="ICD Sub-Chapter" type="valuesvary"/>
+		<hier-level code="D69.V16-level3" level="3" label="Cause of death" type="valuesvary"/>
+	</variable>
+	<variable code="D69.V18" label="ICD-10 130 Cause List (Infants)" type="indent" display-code="F" use-finder="false">
+		<other-param-control code="O_icd" value="D69.V18"/>
+		<value code="GR130-001" label="Certain infectious and parasitic diseases (A00-B99,U07.1)" hierarchy-level="1"/>
+		<value code="GR130-002" label="Certain intestinal infectious diseases (A00-A08)" hierarchy-level="2"/>
+		<value code="GR130-003" label="#Diarrhea and gastroenteritis of infectious origin (A09)" hierarchy-level="2"/>
+		<value code="GR130-004" label="#Tuberculosis (A16-A19)" hierarchy-level="2"/>
+		<value code="GR130-005" label="#Tetanus (A33,A35)" hierarchy-level="2"/>
+		<value code="GR130-006" label="#Diphtheria (A36)" hierarchy-level="2"/>
+		<value code="GR130-007" label="#Whooping cough (A37)" hierarchy-level="2"/>
+		<value code="GR130-008" label="#Meningococcal infection (A39)" hierarchy-level="2"/>
+		<value code="GR130-009" label="#Septicemia (A40-A41)" hierarchy-level="2"/>
+		<value code="GR130-010" label="#Congenital syphilis (A50)" hierarchy-level="2"/>
+		<value code="GR130-011" label="#Gonococcal infection (A54)" hierarchy-level="2"/>
+		<value code="GR130-012" label="Viral diseases (A80-B34,U07.1)" hierarchy-level="2"/>
+		<value code="GR130-013" label="#Acute poliomyelitis (A80)" hierarchy-level="3"/>
+		<value code="GR130-014" label="#Varicella (chickenpox) (B01)" hierarchy-level="3"/>
+		<value code="GR130-015" label="#Measles (B05)" hierarchy-level="3"/>
+		<value code="GR130-016" label="#Human immunodeficiency virus (HIV) disease (B20-B24)" hierarchy-level="3"/>
+		<value code="GR130-017" label="#Mumps (B26)" hierarchy-level="3"/>
+		<value code="GR130-018" label="Other and unspecified viral diseases (A81-B00,B02-B04,B06-B19,B25,B27-B34,U07.1)" hierarchy-level="3"/>
+		<value code="GR130-019" label="#Candidiasis (B37)" hierarchy-level="2"/>
+		<value code="GR130-020" label="#Malaria (B50-B54)" hierarchy-level="2"/>
+		<value code="GR130-021" label="#Pneumocystosis (B59)" hierarchy-level="2"/>
+		<value code="GR130-022" label="All other and unspecified infectious and parasitic diseases (A20-A32,A38,A42-A49,A51-A53,A55-A79,B35-B36,B38-B49,B55-B58,B60-B99)" hierarchy-level="2"/>
+		<value code="GR130-023" label="Neoplasms (C00-D48)" hierarchy-level="1"/>
+		<value code="GR130-024" label="#Malignant neoplasms (C00-C97)" hierarchy-level="2"/>
+		<value code="GR130-025" label="Hodgkin disease and non-Hodgkin lymphomas (C81-C85)" hierarchy-level="3"/>
+		<value code="GR130-026" label="Leukemia (C91-C95)" hierarchy-level="3"/>
+		<value code="GR130-027" label="Other and unspecified malignant neoplasms (C00-C80,C88,C90,C96-C97)" hierarchy-level="3"/>
+		<value code="GR130-028" label="#In situ neoplasms, benign neoplasms and neoplasms of uncertain or unknown behavior (D00-D48)" hierarchy-level="2"/>
+		<value code="GR130-029" label="#Diseases of the blood and blood-forming organs and certain disorders involving the immune mechanism (D50-D89)" hierarchy-level="1"/>
+		<value code="GR130-030" label="Anemias (D50-D64)" hierarchy-level="2"/>
+		<value code="GR130-031" label="Hemorrhagic conditions and other diseases of blood and blood-forming organs (D65-D76)" hierarchy-level="2"/>
+		<value code="GR130-032" label="Certain disorders involving the immune mechanism (D80-D89)" hierarchy-level="2"/>
+		<value code="GR130-033" label="Endocrine, nutritional and metabolic diseases (E00-E88)" hierarchy-level="1"/>
+		<value code="GR130-034" label="#Short stature, not elsewhere classified (E34.3)" hierarchy-level="2"/>
+		<value code="GR130-035" label="#Nutritional deficiencies (E40-E64)" hierarchy-level="2"/>
+		<value code="GR130-036" label="#Cystic fibrosis (E84)" hierarchy-level="2"/>
+		<value code="GR130-037" label="#Volume depletion, disorders of fluid, electrolyte and acid-base balance (E86-E87)" hierarchy-level="2"/>
+		<value code="GR130-038" label="All other endocrine, nutritional and metabolic diseases (E00-E32,E34.0-E34.2,E34.4-E34.9,E65-E83,E85,E88)" hierarchy-level="2"/>
+		<value code="GR130-039" label="Diseases of the nervous system (G00-G98)" hierarchy-level="1"/>
+		<value code="GR130-040" label="#Meningitis (G00,G03)" hierarchy-level="2"/>
+		<value code="GR130-041" label="#Infantile spinal muscular atrophy, type I (Werdnig-Hoffman) (G12.0)" hierarchy-level="2"/>
+		<value code="GR130-042" label="#Infantile cerebral palsy (G80)" hierarchy-level="2"/>
+		<value code="GR130-043" label="#Anoxic brain damage, not elsewhere classified (G93.1)" hierarchy-level="2"/>
+		<value code="GR130-044" label="Other diseases of nervous system (G04,G06-G11,G12.1-G12.9,G20-G72,G81-G92,G93.0,G93.2-G93.9,G95-G98)" hierarchy-level="2"/>
+		<value code="GR130-045" label="#Diseases of the ear and mastoid process (H60-H93)" hierarchy-level="1"/>
+		<value code="GR130-046" label="#Diseases of the circulatory system (I00-I99)" hierarchy-level="1"/>
+		<value code="GR130-047" label="Pulmonary heart disease and diseases of pulmonary circulation (I26-I28)" hierarchy-level="2"/>
+		<value code="GR130-048" label="Pericarditis, endocarditis and myocarditis (I30,I33,I40)" hierarchy-level="2"/>
+		<value code="GR130-049" label="Cardiomyopathy (I42)" hierarchy-level="2"/>
+		<value code="GR130-050" label="Cardiac arrest (I46)" hierarchy-level="2"/>
+		<value code="GR130-051" label="Cerebrovascular diseases (I60-I69)" hierarchy-level="2"/>
+		<value code="GR130-052" label="All other diseases of circulatory system (I00-I25,I31,I34-I38,I44-I45,I47-I51,I70-I99)" hierarchy-level="2"/>
+		<value code="GR130-053" label="Diseases of the respiratory system (J00-J98,U04)" hierarchy-level="1"/>
+		<value code="GR130-054" label="#Acute upper respiratory infections (J00-J06)" hierarchy-level="2"/>
+		<value code="GR130-055" label="#Influenza and pneumonia (J09-J18)" hierarchy-level="2"/>
+		<value code="GR130-056" label="Influenza (J09-J11)" hierarchy-level="3"/>
+		<value code="GR130-057" label="Pneumonia (J12-J18)" hierarchy-level="3"/>
+		<value code="GR130-058" label="#Acute bronchitis and acute bronchiolitis (J20-J21)" hierarchy-level="2"/>
+		<value code="GR130-059" label="#Bronchitis, chronic and unspecified (J40-J42)" hierarchy-level="2"/>
+		<value code="GR130-060" label="#Asthma (J45-J46)" hierarchy-level="2"/>
+		<value code="GR130-061" label="#Pneumonitis due to solids and liquids (J69)" hierarchy-level="2"/>
+		<value code="GR130-062" label="Other and unspecified diseases of respiratory system (J22,J30-J39,J43-J44,J47-J68,J70-J98,U04)" hierarchy-level="2"/>
+		<value code="GR130-063" label="Diseases of the digestive system (K00-K92)" hierarchy-level="1"/>
+		<value code="GR130-064" label="#Gastritis, duodenitis, and noninfective enteritis and colitis (K29,K50-K55)" hierarchy-level="2"/>
+		<value code="GR130-065" label="#Hernia of abdominal cavity and intestinal obstruction without hernia (K40-K46,K56)" hierarchy-level="2"/>
+		<value code="GR130-066" label="All other and unspecified diseases of digestive system (K00-K28,K30-K38,K57-K92)" hierarchy-level="2"/>
+		<value code="GR130-067" label="Diseases of the genitourinary system (N00-N95)" hierarchy-level="1"/>
+		<value code="GR130-068" label="#Renal failure and other disorders of kidney (N17-N19,N25,N27)" hierarchy-level="2"/>
+		<value code="GR130-069" label="Other and unspecified diseases of genitourinary system (N00-N15,N20-N23,N26,N28-N95)" hierarchy-level="2"/>
+		<value code="GR130-070" label="Certain conditions originating in the perinatal period (P00-P96)" hierarchy-level="1"/>
+		<value code="GR130-071" label="Newborn affected by maternal factors and by complications of pregnancy, labor and delivery (P00-P04)" hierarchy-level="2"/>
+		<value code="GR130-072" label="#Newborn affected by maternal hypertensive disorders (P00.0)" hierarchy-level="3"/>
+		<value code="GR130-073" label="#Newborn affected by other maternal conditions which may be unrelated to present pregnancy (P00.1-P00.9)" hierarchy-level="3"/>
+		<value code="GR130-074" label="#Newborn affected by maternal complications of pregnancy (P01)" hierarchy-level="3"/>
+		<value code="GR130-075" label="Newborn affected by incompetent cervix (P01.0)" hierarchy-level="4"/>
+		<value code="GR130-076" label="Newborn affected by premature rupture of membranes (P01.1)" hierarchy-level="4"/>
+		<value code="GR130-077" label="Newborn affected by multiple pregnancy (P01.5)" hierarchy-level="4"/>
+		<value code="GR130-078" label="Newborn affected by other maternal complications of pregnancy (P01.2-P01.4,P01.6-P01.9)" hierarchy-level="4"/>
+		<value code="GR130-079" label="#Newborn affected by complications of placenta, cord and membranes (P02)" hierarchy-level="3"/>
+		<value code="GR130-080" label="Newborn affected by complications involving placenta (P02.0-P02.3)" hierarchy-level="4"/>
+		<value code="GR130-081" label="Newborn affected by complications involving cord (P02.4-P02.6)" hierarchy-level="4"/>
+		<value code="GR130-082" label="Newborn affected by chorioamnionitis (P02.7)" hierarchy-level="4"/>
+		<value code="GR130-083" label="Newborn affected by other and unspecified abnormalities of membranes (P02.8-P02.9)" hierarchy-level="4"/>
+		<value code="GR130-084" label="#Newborn affected by other complications of labor and delivery (P03)" hierarchy-level="3"/>
+		<value code="GR130-085" label="#Newborn affected by noxious influences transmitted via placenta or breast milk (P04)" hierarchy-level="3"/>
+		<value code="GR130-086" label="Disorders related to length of gestation and fetal malnutrition (P05-P08)" hierarchy-level="2"/>
+		<value code="GR130-087" label="#Slow fetal growth and fetal malnutrition (P05)" hierarchy-level="3"/>
+		<value code="GR130-088" label="#Disorders related to short gestation and low birth weight, not elsewhere classified (P07)" hierarchy-level="3"/>
+		<value code="GR130-089" label="Extremely low birth weight or extreme immaturity (P07.0,P07.2)" hierarchy-level="4"/>
+		<value code="GR130-090" label="Other low birth weight or preterm (P07.1,P07.3)" hierarchy-level="4"/>
+		<value code="GR130-091" label="#Disorders related to long gestation and high birth weight (P08)" hierarchy-level="3"/>
+		<value code="GR130-092" label="#Birth trauma (P10-P15)" hierarchy-level="2"/>
+		<value code="GR130-093" label="#Intrauterine hypoxia and birth asphyxia (P20-P21)" hierarchy-level="2"/>
+		<value code="GR130-094" label="Intrauterine hypoxia (P20)" hierarchy-level="3"/>
+		<value code="GR130-095" label="Birth asphyxia (P21)" hierarchy-level="3"/>
+		<value code="GR130-096" label="#Respiratory distress of newborn (P22)" hierarchy-level="2"/>
+		<value code="GR130-097" label="Other respiratory conditions originating in the perinatal period (P23-P28)" hierarchy-level="2"/>
+		<value code="GR130-098" label="#Congenital pneumonia (P23)" hierarchy-level="3"/>
+		<value code="GR130-099" label="#Neonatal aspiration syndromes (P24)" hierarchy-level="3"/>
+		<value code="GR130-100" label="#Interstitial emphysema and related conditions originating in the perinatal period (P25)" hierarchy-level="3"/>
+		<value code="GR130-101" label="#Pulmonary hemorrhage originating in the perinatal period (P26)" hierarchy-level="3"/>
+		<value code="GR130-102" label="#Chronic respiratory disease originating in the perinatal period (P27)" hierarchy-level="3"/>
+		<value code="GR130-103" label="#Atelectasis (P28.0-P28.1)" hierarchy-level="3"/>
+		<value code="GR130-104" label="All other respiratory conditions originating in the perinatal period (P28.2-P28.9)" hierarchy-level="3"/>
+		<value code="GR130-105" label="Infections specific to the perinatal period (P35-P39)" hierarchy-level="2"/>
+		<value code="GR130-106" label="#Bacterial sepsis of newborn (P36)" hierarchy-level="3"/>
+		<value code="GR130-107" label="#Omphalitis of newborn with or without mild hemorrhage (P38)" hierarchy-level="3"/>
+		<value code="GR130-108" label="All other infections specific to the perinatal period (P35,P37,P39)" hierarchy-level="3"/>
+		<value code="GR130-109" label="Hemorrhagic and hematological disorders of newborn (P50-P61)" hierarchy-level="2"/>
+		<value code="GR130-110" label="#Neonatal hemorrhage (P50-P52,P54)" hierarchy-level="3"/>
+		<value code="GR130-111" label="#Hemorrhagic disease of newborn (P53)" hierarchy-level="3"/>
+		<value code="GR130-112" label="#Hemolytic disease of newborn due to isoimmunization and other perinatal jaundice (P55-P59)" hierarchy-level="3"/>
+		<value code="GR130-113" label="#Hematological disorders (P60-P61)" hierarchy-level="3"/>
+		<value code="GR130-114" label="#Syndrome of infant of a diabetic mother and neonatal diabetes mellitus (P70.0-P70.2)" hierarchy-level="2"/>
+		<value code="GR130-115" label="#Necrotizing enterocolitis of newborn (P77)" hierarchy-level="2"/>
+		<value code="GR130-116" label="#Hydrops fetalis not due to hemolytic disease (P83.2)" hierarchy-level="2"/>
+		<value code="GR130-117" label="Other perinatal conditions (P29,P70.3-P70.9,P71-P76,P78-P81,P83.0-P83.1,P83.3-P83.9,P90-P96)" hierarchy-level="2"/>
+		<value code="GR130-118" label="#Congenital malformations, deformations and chromosomal abnormalities (Q00-Q99)" hierarchy-level="1"/>
+		<value code="GR130-119" label="Anencephaly and similar malformations (Q00)" hierarchy-level="2"/>
+		<value code="GR130-120" label="Congenital hydrocephalus (Q03)" hierarchy-level="2"/>
+		<value code="GR130-121" label="Spina bifida (Q05)" hierarchy-level="2"/>
+		<value code="GR130-122" label="Other congenital malformations of nervous system (Q01-Q02,Q04,Q06-Q07)" hierarchy-level="2"/>
+		<value code="GR130-123" label="Congenital malformations of heart (Q20-Q24)" hierarchy-level="2"/>
+		<value code="GR130-124" label="Other congenital malformations of circulatory system (Q25-Q28)" hierarchy-level="2"/>
+		<value code="GR130-125" label="Congenital malformations of respiratory system (Q30-Q34)" hierarchy-level="2"/>
+		<value code="GR130-126" label="Congenital malformations of digestive system (Q35-Q45)" hierarchy-level="2"/>
+		<value code="GR130-127" label="Congenital malformations of genitourinary system (Q50-Q64)" hierarchy-level="2"/>
+		<value code="GR130-128" label="Congenital malformations and deformations of musculoskeletal system, limbs and integument (Q65-Q85)" hierarchy-level="2"/>
+		<value code="GR130-129" label="Down syndrome (Q90)" hierarchy-level="2"/>
+		<value code="GR130-130" label="Edward syndrome (Q91.0-Q91.3)" hierarchy-level="2"/>
+		<value code="GR130-131" label="Patau syndrome (Q91.4-Q91.7)" hierarchy-level="2"/>
+		<value code="GR130-132" label="Other congenital malformations and deformations (Q10-Q18,Q86-Q89)" hierarchy-level="2"/>
+		<value code="GR130-133" label="Other chromosomal abnormalities, not elsewhere classified (Q92-Q99)" hierarchy-level="2"/>
+		<value code="GR130-134" label="Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)" hierarchy-level="1"/>
+		<value code="GR130-135" label="#Sudden infant death syndrome (R95)" hierarchy-level="2"/>
+		<value code="GR130-136" label="Other symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R53,R55-R94,R96-R99)" hierarchy-level="2"/>
+		<value code="GR130-137" label="All other diseases (F00-F99,H00-H57,L00-M99)" hierarchy-level="1"/>
+		<value code="GR130-138" label="External causes of mortality (*U01,V01-Y84)" hierarchy-level="1"/>
+		<value code="GR130-139" label="#Accidents (unintentional injuries) (V01-X59)" hierarchy-level="2"/>
+		<value code="GR130-140" label="Transport accidents (V01-V99)" hierarchy-level="3"/>
+		<value code="GR130-141" label="Motor vehicle accidents (V02-V04,V09.0,V09.2,V12-V14,V19.0-V19.2,V19.4-V19.6,V20-V79,V80.3-V80.5,V81.0-V81.1,V82.0-V82.1,V83-V86,V87.0-V87.8,V88.0-V88.8,V89.0,V89.2)" hierarchy-level="4"/>
+		<value code="GR130-142" label="Other and unspecified transport accidents (V01,V05-V06,V09.1,V09.3-V09.9,V10-V11,V15-V18,V19.3,V19.8-V19.9,V80.0-V80.2,V80.6-V80.9,V81.2-V81.9,V82.2-V82.9,V87.9,V88.9,V89.1,V89.3,V89.9,V90-V99)" hierarchy-level="4"/>
+		<value code="GR130-143" label="Falls (W00-W19)" hierarchy-level="3"/>
+		<value code="GR130-144" label="Accidental discharge of firearms (W32-W34)" hierarchy-level="3"/>
+		<value code="GR130-145" label="Accidental drowning and submersion (W65-W74)" hierarchy-level="3"/>
+		<value code="GR130-146" label="Accidental suffocation and strangulation in bed (W75)" hierarchy-level="3"/>
+		<value code="GR130-147" label="Other accidental suffocation and strangulation (W76-W77,W81-W84)" hierarchy-level="3"/>
+		<value code="GR130-148" label="Accidental inhalation and ingestion of food or other objects causing obstruction of respiratory tract (W78-W80)" hierarchy-level="3"/>
+		<value code="GR130-149" label="Accidents caused by exposure to smoke, fire and flames (X00-X09)" hierarchy-level="3"/>
+		<value code="GR130-150" label="Accidental poisoning and exposure to noxious substances (X40-X49)" hierarchy-level="3"/>
+		<value code="GR130-151" label="Other and unspecified accidents (W20-W31,W35-W64,W85-W99,X10-X39,X50-X59)" hierarchy-level="3"/>
+		<value code="GR130-152" label="#Assault (homicide) (*U01,X85-Y09)" hierarchy-level="2"/>
+		<value code="GR130-153" label="Assault (homicide) by hanging, strangulation and suffocation (X91)" hierarchy-level="3"/>
+		<value code="GR130-154" label="Assault (homicide) by discharge of firearms (*U01.4,X93-X95)" hierarchy-level="3"/>
+		<value code="GR130-155" label="Neglect, abandonment and other maltreatment syndromes (Y06-Y07)" hierarchy-level="3"/>
+		<value code="GR130-156" label="Assault (homicide) by other and unspecified means (*U01.0-*U01.3,*U01.5-*U01.9,X85-X90,X92,X96-X99,Y00-Y05,Y08-Y09)" hierarchy-level="3"/>
+		<value code="GR130-157" label="#Complications of medical and surgical care (Y40-Y84)" hierarchy-level="2"/>
+		<value code="GR130-158" label="Other external causes (Y10-Y36)" hierarchy-level="2"/>
+		<value code="GR130-999" label="All unspecified codes" hierarchy-level="1"/>
+	</variable>
+	<variable groupby-heading="endgroup"/>
+	<variable groupby-heading="Infant characteristics"/>
+	<variable code="D69.V13" label="Age of Infant at Death" type="" display-code="F" use-finder="false">
+		<value code="01" label="Under 1 hour"/>
+		<value code="02" label="1 - 23 hours"/>
+		<value code="03" label="1 - 6 days"/>
+		<value code="04" label="7 - 27 days"/>
+		<value code="05" label="28 - 364 days"/>
+	</variable>
+	<variable code="D69.V9" label="Year of Death" type="default=2024,range=2007-2024" display-code="F" use-finder="false">
+		<range>
+			<min code="2007" label="2007"/>
+			<max code="2024" label="2024"/>
+		</range>
+		<value code="2007" label="2007"/>
+		<value code="2008" label="2008"/>
+		<value code="2009" label="2009"/>
+		<value code="2010" label="2010"/>
+		<value code="2011" label="2011"/>
+		<value code="2012" label="2012"/>
+		<value code="2013" label="2013"/>
+		<value code="2014" label="2014"/>
+		<value code="2015" label="2015"/>
+		<value code="2016" label="2016"/>
+		<value code="2017" label="2017"/>
+		<value code="2018" label="2018"/>
+		<value code="2019" label="2019"/>
+		<value code="2020" label="2020"/>
+		<value code="2021" label="2021"/>
+		<value code="2022" label="2022"/>
+		<value code="2023" label="2023"/>
+		<value code="2024" label="2024"/>
+	</variable>
+	<variable code="D69.V3" label="Sex" type="" display-code="F" use-finder="false">
+		<value code="F" label="Female"/>
+		<value code="M" label="Male"/>
+	</variable>
+	<variable groupby-heading="endgroup"/>
+	<measure code="D69.M1" label="Deaths" type="count" datatype="int" isdefault="true"/>
+	<measure code="D69.M2" label="Births" type="pop" datatype="int" isdefault="true"/>
+	<measure code="D69.M3" label="Death Rate" type="rate" datatype="double" isdefault="true"/>
+<documentation>
+	<citation>Centers for Disease Control and Prevention, National Center for Health Statistics. National Vital Statistics System, 
+		Linked Birth / Infant Deaths on CDC WONDER Online Database. Data are from the Linked Birth / Infant Deaths Records 2007-2024, 
+		as compiled from data provided by the 57 vital statistics jurisdictions through the Vital Statistics Cooperative Program.</citation>
+	<helpfile>/wonder/help/lbd.html</helpfile>
+	<jumppageURL>/lbd.html</jumppageURL>
+	<jumppageText>Linked Birth / Infant Death Records</jumppageText>
+	<citationURL>http://wonder.cdc.gov/lbd-current.html</citationURL>
+	<about><p>
+			This data collection provides counts and rates for deaths of children under 1 year of age, 
+			occurring within the United States to U.S. residents. 
+			Information from death certificates has been linked to corresponding birth certificates. 
+			Data are available by county of mother's residence, child's age, underlying cause of death, sex, birth weight, 
+			birth plurality, birth order, gestational age at birth, period of prenatal care, maternal race and ethnicity, 
+			maternal age, maternal education and marital status. 
+			Underlying causes of death are coded with the International Classification of Diseases, revision 10.
+			</p>
+			<p>
+			The data are produced by the National Center for Health Statistics.
+			</p>
+		<p>
+		<b>Data Use Restrictions:</b>
+		</p>
+		<p>
+		The Public Health Service Act (42 U.S.C. 242m(d)) provides that the data collected by the 
+		National Center for Health Statistics (NCHS) may be used only for the purpose for which they were obtained; 
+		any effort to determine the identity of any reported cases, or to use the information for any purpose other 
+		than for health statistical reporting and analysis, is against the law. Therefore users will:
+
+		<ul><li>Use these data for health statistical reporting and analysis only. 
+		</li><li>Do not present or publish birth or death counts of 9 or fewer or
+			birth or death rates based on counts of nine or fewer (in figures, graphs, maps, tables, etc.).
+		</li><li>Make no attempt to learn the identity of any person or establishment included in these data.
+		</li><li>Make no disclosure or other use of the identity of any person or establishment discovered inadvertently 
+			and advise the NCHS Confidentiality Officer of any such discovery.
+		</li></ul>
+
+		<div style="margin-left: 60px; margin-top: -15px">
+		<br/> Confidentiality Officer 
+		<br/> National Center for Health Statistics 
+		<br/> 3311 Toledo Road
+		<br/> Hyattsville, MD 20782 
+		<br/> Telephone 888-642-4159
+ 		<br/> Email: nchsconfidentiality@cdc.gov
+		</div>
+		</p>
+		<p>
+		<b> Sanctions for Violating Rules: </b>
+		</p>
+		<p>
+		Researchers who violate the terms of the data use restrictions will lose access to WONDER 
+		and their sponsors and institutions will be notified.  Researchers who are suspected of 
+		violating the rules may be prevented from using WONDER until an investigation can be completed.
+		Deliberately making a false statement in any matter within the jurisdiction of any department or 
+		agency of the Federal government violates 18 USC 1001 and is punishable by a fine of up to $10,000 
+		or up to 5 years in prison, or both.
+		</p></about>
+	<dataurl>http://www.cdc.gov/nchs/data_access/VitalStatsOnline.htm#Period_Linked</dataurl>
+	<caveat code="D69.C1a">
+		<text evaluate="false"><![CDATA['Suppressed' appears instead of death, birth, and rate values when the death value represents 0-9 
+				sub-national events. This is because the data do not meet the criteria for confidentiality constraints.
+				#Assurance of Confidentiality#]]></text>
+		<rule>wonder:nat-suppressed-flag()</rule>
+	</caveat>
+	<caveat code="D69.C1b">
+		<text evaluate="false"><![CDATA['Unreliable' appears for rates when there are fewer than 20 deaths in the numerator. This is because the 
+				figure does not meet the NCHS standard of reliability or precision. #Unreliable#]]></text>
+		<rule>wonder:lbd-unreliable-flag()</rule>
+	</caveat>
+	<caveat code="D69.C1c">
+		<text evaluate="false"><![CDATA['Missing County' appears when county data is not available for a certain year. This occurs because the county 
+				did not meet minimum population standards and thus the data for the county was recoded to the 
+				"Unidentified Counties" category for the state of the county. #Missing#]]></text>
+		<rule>wonder:nat-missing-county-flag()</rule>
+	</caveat>
+	<caveat code="D69.C1d">
+		<text evaluate="false"><![CDATA['Not Applicable' appears when OE gestation is not available for a certain year. #NotApplicable#]]></text>
+		<rule>wonder:nat-NA-flag()</rule>
+	</caveat>
+	<caveat code="D69.C1e">
+		<text evaluate="false"><![CDATA['Missing Race' appears when Single Race categories are not available for births before year 
+				2017.  Maternal race data for years before 2017 are recoded to the Single Race 
+				category "Not Available".  #About-Single-Race#]]></text>
+		<rule>wonder:nat-missing-race-flag()</rule>
+	</caveat>
+	<caveat code="D69.C2a">
+		<text evaluate="false"><![CDATA[Infant deaths are weighted so numbers may not exactly add to totals due to 
+				rounding. #WeightFactors-Totals#]]></text>
+		<rule>true()</rule>
+	</caveat>
+	<caveat code="D69.C2b">
+		<text evaluate="false"><![CDATA[Note that there may be slight differences in the number of infant deaths when comparing the 
+					Linked Birth / Death Records to the other vital statistics.
+					#Weight Factors#]]></text>
+		<rule>true()</rule>
+	</caveat>
+	<caveat code="D69.C2c">
+		<text evaluate="false"><![CDATA[County-level data are shown only for counties with populations of 250,000 persons or more. 
+				Data for all counties with fewer than 250,000 persons within a state are combined together under the 
+				label "Unidentified Counties."]]></text>
+		<rule>wonder:lbd-unidentified()</rule>
+	</caveat>
+	<caveat code="D69.C2d1">
+		<text evaluate="false"><![CDATA[About excluded prenatal care data:  
+					<p>
+					Prenatal care data  are recoded to "Excluded" for those reporting areas  
+					that used the 1989 revision of the U.S. Standard Certificate of Birth, 
+					because their data for prenatal care are not comparable to the data 
+					from the reporting areas using the 2003 revision of the U.S. Standard Certificate of Birth.  
+					Note that prior data years (data for deaths ocurring in years 2003 - 2006) 
+					excluded prenatal care data 
+					from those reporting areas that had adopted the 
+					2003 revision of the U.S. Standard Certificate of Birth.
+					In California, only the prenatal care data are recoded to "Excluded" 
+					for deaths occurring in 2007.
+					<ul><li>
+					The following reporting areas have prenatal care data excluded:
+						<ul><li> 
+						For births that occurred in 2007:&nbsp; 
+						Alabama, Alaska, Arizona, Arkansas, California, Colorado, Connecticut, District of Columbia, 
+						Georgia, Hawaii, Illinois, Indiana, Iowa, Louisiana, Maine, Maryland, Massachusetts,
+						Michigan, Minnesota, Mississippi, Missouri, Montana, Nevada, 
+						New Jersey, New Mexico,	New York, North Carolina, Oklahoma, Oregon, Rhode Island,
+						Utah, Virginia, West Virginia and Wisconsin (34 reporting areas). 
+						</li><li>
+						For births that occurred in 2008:&nbsp; 
+						Alabama, Alaska, Arizona, Arkansas, Connecticut, District of Columbia, Georgia, Hawaii, Illinois, 
+						Louisiana, Maine, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nevada, 
+						New Jersey, New Mexico, New York, North Carolina, Oklahoma, Oregon, Rhode Island, Utah, Virginia, 
+						West Virginia and Wisconsin (30 reporting areas). 
+						</li><li>
+						For births that occurred in 2009:&nbsp; 
+						Alabama, Alaska, Arizona, Arkansas, Connecticut, District of Columbia, Hawaii, Illinois, 
+						Louisiana, Maine, Maryland, Massachusetts, Minnesota, Mississippi, Missouri, Nevada, 
+						New Jersey, North Carolina, Oklahoma, Rhode Island, Utah, Virginia, 
+						West Virginia and Wisconsin (24 reporting areas). 
+						</li><li>
+						For births that occurred in 2010:&nbsp; 
+						Alabama, Alaska, Arizona, Arkansas, Connecticut, District of Columbia, Hawaii, Illinois, 
+						Louisiana, Maine, Maryland, Massachusetts, Minnesota, Mississippi, Missouri, Nevada, 
+						New Jersey, North Carolina, Oklahoma, Rhode Island, Virginia, 
+						West Virginia and Wisconsin (23 reporting areas). 
+						</li><li>
+						For births that occurred in 2011:&nbsp; 
+						Alabama, Alaska, Arizona, Arkansas, Connecticut, Hawaii,
+						Louisiana, Maine, Massachusetts, Minnesota, Mississippi,
+						New Jersey, North Carolina, Rhode Island, Virginia, 
+						West Virginia and Wisconsin (17 reporting areas). 
+						</li><li>
+						For births that occurred in 2012:&nbsp; 
+						Alabama, Alaska, Arizona, Arkansas, Connecticut, Hawaii,
+						Maine, Massachusetts, Minnesota, Mississippi, New Jersey, 
+						Rhode Island, Virginia, and West Virginia (14 reporting areas).
+						</li><li>
+						For births that occurred in 2013:&nbsp; 
+						Alabama, Alaska, Arizona, Arkansas, Connecticut, Hawaii,
+						Maine, Mississippi, New Jersey, 
+						Rhode Island, Virginia, and West Virginia (12 reporting areas).
+						</li><li>
+						For births that occurred in 2014:&nbsp; 
+						Alabama, Arizona, Arkansas, Connecticut, Hawaii,
+						Maine, New Jersey, Rhode Island, and West Virginia (9 reporting areas).
+						</li><li>
+						For births that occurred in 2015:&nbsp; 
+						Connecticut, and New Jersey (2 reporting areas).
+						</li><li>
+						For births that occurred in 2016:&nbsp; 
+						Connecticut, and New Jersey (2 reporting areas).
+						</li></ul>
+					</li></ul>
+					</p>]]></text>
+		<rule>wonder:nat-field('V7')</rule>
+	</caveat>
+	<caveat code="D69.C2d2">
+		<text evaluate="false"><![CDATA[About excluded education data:  
+					<p>
+					Education data are recoded to "Excluded" for those reporting areas  
+					that used the 1989 revision of the U.S. Standard Certificate of Birth, 
+					because their data for education are not comparable to the data 
+					from the reporting areas using the 2003 revision of the U.S. Standard Certificate of Birth.  
+					Note that prior data years (data for deaths ocurring in years 2003 - 2006) 
+					excluded education data 
+					from those reporting areas that had adopted the 
+					2003 revision of the U.S. Standard Certificate of Birth.
+					<ul><li>
+					The following reporting areas have education data excluded:
+						<ul><li> 
+						For births that occurred in 2007:&nbsp; 
+						Alabama, Alaska, Arizona, Arkansas, Colorado, Connecticut, District of Columbia, 
+						Georgia, Hawaii, Illinois, Indiana, Iowa, Louisiana, Maine, Maryland, Massachusetts,
+						Michigan, Minnesota, Mississippi, Missouri, Montana, Nevada, 
+						New Jersey, New Mexico,	New York, North Carolina, Oklahoma, Oregon, Rhode Island,
+						Utah, Virginia, West Virginia and Wisconsin (33 reporting areas). 
+						</li><li>
+						For births that occurred in 2008:&nbsp; 
+						Alabama, Alaska, Arizona, Arkansas, Connecticut, District of Columbia, Georgia, Hawaii, Illinois, Louisiana, 
+						Maine, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nevada, New Jersey, New Mexico,
+						New York, North Carolina, Oklahoma, Oregon, Rhode Island, Utah, Virginia, West Virginia and Wisconsin (30 reporting areas).
+						</li><li>
+						For births that occurred in 2009:&nbsp; 
+						Alabama, Alaska, Arizona, Arkansas, Connecticut, District of Columbia, Hawaii, Illinois, Louisiana, 
+						Maine, Maryland, Massachusetts, Minnesota, Mississippi, Missouri, Nevada, New Jersey, 
+						North Carolina, Oklahoma, Rhode Island, Utah, Virginia, West Virginia and Wisconsin (24 reporting areas).
+						</li><li>
+						For births that occurred in 2010:&nbsp; 
+						Alabama, Alaska, Arizona, Arkansas, Connecticut, District of Columbia, Hawaii, Illinois, Louisiana, 
+						Maine, Maryland, Massachusetts, Minnesota, Mississippi, Missouri, Nevada, New Jersey, 
+						North Carolina, Oklahoma, Rhode Island, Virginia, West Virginia and Wisconsin (23 reporting areas).
+						</li><li>
+						For births that occurred in 2011:&nbsp; 
+						Alabama, Alaska, Arizona, Arkansas, Connecticut, Hawaii, Louisiana, 
+						Maine, Massachusetts, Minnesota, Mississippi, New Jersey, 
+						North Carolina, Rhode Island, Virginia, West Virginia and Wisconsin (17 reporting areas).
+						</li><li>
+						For births that occurred in 2012:&nbsp; 
+						Alabama, Alaska, Arizona, Arkansas, Connecticut, Hawaii,
+						Maine, Massachusetts, Minnesota, Mississippi, New Jersey, 
+						Rhode Island, Virginia, and West Virginia (14 reporting areas).
+						</li><li>
+						For births that occurred in 2013:&nbsp; 
+						Alabama, Alaska, Arizona, Arkansas, Connecticut, Hawaii,
+						Maine, Mississippi, New Jersey, 
+						Rhode Island, Virginia, and West Virginia (12 reporting areas).
+						</li><li>
+						For births that occurred in 2014:&nbsp; 
+						Alabama, Arizona, Arkansas, Connecticut, Hawaii,
+						Maine, New Jersey, Rhode Island, and West Virginia (9 reporting areas).
+						</li><li>
+						For births that occurred in 2015:&nbsp; 
+						Connecticut, and New Jersey (2 reporting areas).
+						</li><li>
+						For births that occurred in 2016:&nbsp; 
+						Connecticut, and New Jersey (2 reporting areas).
+						</li></ul>
+					</li></ul>
+					</p>]]></text>
+		<rule>wonder:nat-field('V5')</rule>
+	</caveat>
+	<caveat xmlns:wonder="http://wonder.cdc.gov" xmlns:xalan="http://xml.apache.org/xalan" code="D69.C2e">
+		<text evaluate="true">concat("These items in the results table are not fully selected: ", wonder:partial-hier-labels(), ". The Query Description lists the actual values selected.")</text>
+		<rule>wonder:partial-hier()</rule>
+	</caveat>
+	<caveat code="D69.C2f">
+		<text evaluate="false"><![CDATA[Circumstances in Georgia for the years 2008 and 2009 have resulted in unusually high death counts for the ICD-10 cause of death code 
+					R99, "Other ill-defined and unspecified causes of mortality." Caution should be used in interpreting these data. 
+					#Georgia-Reporting-Anomalies#]]></text>
+		<rule>wonder:lbd-ga-cod()</rule>
+	</caveat>
+	<caveat code="D69.C2g">
+		<text evaluate="false"><![CDATA[Circumstances in New Jersey for the year 2009 have resulted in unusually high death counts for the ICD-10 cause of death code 
+					R99, "Other ill-defined and unspecified causes of mortality" and therefore unusually low death counts in other ICD-10 codes, most notably 
+					R95, "Sudden Infant Death Syndrome" and 
+					X40-X49, "Unintentional poisoning." Caution should be used in interpreting these data.
+					#New-Jersey-Reporting-Anomalies#]]></text>
+		<rule>wonder:lbd-nj-cod()</rule>
+	</caveat>
+	<caveat code="D69.C2h">
+		<text evaluate="false"><![CDATA[Changes to cause of death classification affect reporting trends.
+					#ICD-10 Changes#]]></text>
+		<rule>wonder:cause-of-death()</rule>
+	</caveat>
+	<caveat code="D69.C2i">
+		<text evaluate="false"><![CDATA[OE Gestation data is only available starting in 2015. Caution should be used interpreting results 
+					containing OE Gestation selections and years before 2015.]]></text>
+		<rule>wonder:nat-field('V30') or wonder:nat-field('V31') or wonder:nat-field('V32')</rule>
+	</caveat>
+	<caveat code="D69.C2j">
+		<text evaluate="false"><![CDATA[Single Race categories are not available for births before year 2017.  Maternal single race data 
+				for years before 2017 are recoded to the Single Race category "Not Available".  #About-Single-Race#]]></text>
+		<rule>wonder:nat-field('V42')</rule>
+	</caveat>
+	<caveat code="D69.C2k">
+		<text evaluate="false"><![CDATA[Beginning in 2017, due to state statutory restrictions, California no longer provides record-level data on the 
+				marital status of the mother for births occurring in California to California residents and non-residents 
+				(including residents of other states). For these births, Marital Status is coded as "Not Reported."]]></text>
+		<rule>wonder:nat-field('V11')</rule>
+	</caveat>
+	<caveat code="D69.C2l">
+		<text evaluate="false"><![CDATA[On August 5, 2020, the 2017 death rates and the number of live births by Mother's Single Race were corrected. #Errata-2017-Maternal-Single-Race#]]></text>
+		<rule>wonder:lbd-single-race()</rule>
+	</caveat>
+	<caveat code="D169.C2m">
+		<text evaluate="false"><![CDATA[Beginning with 2020, bridged race is no longer available.]]></text>
+		<rule>wonder:nat-field('V2')</rule>
+	</caveat>
+	<caveat code="D69.C4a">
+		<text evaluate="false"><![CDATA[Dade county, Florida (FIPS code 12025) was renamed Miami-Dade County (FIPS code 12086) effective November 13, 1997. The area is coded to Miami-Dade (12086) after 2002 and Dade (12025) for earlier years in other linked-birth datasets.]]></text>
+		<rule>wonder:lbd-ctys('12', '12086')</rule>
+	</caveat>
+	<caveat code="D69.C4b">
+		<text evaluate="false"><![CDATA[The independent city of Baltimore, Maryland (FIPS code 24510) is reported separately from Baltimore county (FIPS code 24005).]]></text>
+		<rule>wonder:lbd-ctys('24', '24510,24005')</rule>
+	</caveat>
+	<caveat code="D69.C4c">
+		<text evaluate="false"><![CDATA[The independent city of St. Louis, Missouri (FIPS code 29510) is reported separately from St. Louis county (FIPS code 29189).]]></text>
+		<rule>wonder:lbd-ctys('29', '29510,29189')</rule>
+	</caveat>
+	<caveat code="D69.C4d">
+		<text evaluate="false"><![CDATA[Bronx, New York (FIPS code 36005) represents Bronx Borough, New York City.]]></text>
+		<rule>wonder:lbd-ctys('36', '36005')</rule>
+	</caveat>
+	<caveat code="D69.C4e">
+		<text evaluate="false"><![CDATA[Kings county, New York (FIPS code 36047) represents Brooklyn Borough, New York City.]]></text>
+		<rule>wonder:lbd-ctys('36', '36047')</rule>
+	</caveat>
+	<caveat code="D69.C4f">
+		<text evaluate="false"><![CDATA[New York county, New York (FIPS code 36061) represents Manhattan Borough, New York City.]]></text>
+		<rule>wonder:lbd-ctys('36', '36061')</rule>
+	</caveat>
+	<caveat code="D69.C4g">
+		<text evaluate="false"><![CDATA[Queens, New York (FIPS code 36081) represents Queens Borough, New York City.]]></text>
+		<rule>wonder:lbd-ctys('36', '36081')</rule>
+	</caveat>
+	<caveat code="D69.C4h">
+		<text evaluate="false"><![CDATA[Richmond county, New York (FIPS code 36085) represents Staten Island Borough, New York City.]]></text>
+		<rule>wonder:lbd-ctys('36', '36085')</rule>
+	</caveat>
+	<caveat code="D69.C02j">
+		<text evaluate="false"><![CDATA[As a result of population changes the following counties do not have data available for all years.<br/> 
+				Before 2014 the data for the following counties was recoded to the "Unidentified Counties" category within the state of the county 
+				because they did not meet minimum population standards.
+				Pinal County, AZ (04021);     
+				Marin County, CA (06041);      
+				Merced County, CA (06047);    
+				Placer County, CA (06061);      
+				San Luis Obispo County, CA (06079);      
+				Douglas County, CO (08035);     
+				Weld County, CO (08123);    
+				Lake County, FL (12069);      
+				Leon County, FL (12073);     
+				Osceola County, FL (12097);     
+				St. Lucie County, FL (12111);     
+				Chatham County, GA (13051);     
+				Clayton County, GA (13063);    
+				Hamilton County, IN (18057);   
+				Howard County, MD (24027);  
+				Kalamazoo County, MI (26077);      
+				Ottawa County, MI (26139);     
+				Greene County, MO (29077);       
+				Durham County, NC (37063);     
+				Cleveland County, OK (40027);     
+				Horry County, SC (45051);     
+				Lexington County, SC (45063);     
+				Rutherford County, TN (47149);     
+				Bell County, TX (48027);     
+				Brazoria County, TX (48039);     
+				Lubbock County, TX (48303);     
+				Webb County, TX (48479);     
+				Williamson County, TX (48491);     
+				Davis County, UT (49011);     
+				Loudoun County, VA (51107);     
+				Kitsap County, WA (53035);     
+				Thurston County, WA (53067).     
+				<br/>
+				After 2013 the data for the following counties was recoded to the "Unidentified Counties" category within the state of the county 
+				because they did not meet minimum population standards.
+				Hinds County, MS (28049);
+				Mahoning County, OH (39099).]]></text>
+		<rule>wonder:lbd-unidentified-county('04021,06041,06047,06061,06079,08035,08123,12069,12073,12097,12111,13051,13063,18057,24027,26077,26139,29077,37063,40027,45051,45063,47149,48027,48039,48303,48479,48491,49011,51107,53035,53067,28049,39099')</rule>
+	</caveat>
+</documentation>
+<missing var1="D69.V19-level4" var2="D69.V9" flag="Missing County">
+	<alias code="D69.V10" alias="D69.V19"/>
+	<alias code="D69.V10-level1" alias="D69.V19-level3"/>
+	<alias code="D69.V10-level2" alias="D69.V19-level4"/>
+	<alias code="D69.V26" alias="D69.V19"/>
+	<alias code="D69.V26-level2" alias="D69.V19-level3"/>
+	<alias code="D69.V26-level3" alias="D69.V19-level4"/>
+	<instance code="04021">
+		<range>2007-2013</range>
+	</instance>
+	<instance code="06041">
+		<range>2007-2013</range>
+	</instance>
+	<instance code="06047">
+		<range>2007-2013</range>
+	</instance>
+	<instance code="06061">
+		<range>2007-2013</range>
+	</instance>
+	<instance code="06079">
+		<range>2007-2013</range>
+	</instance>
+	<instance code="08035">
+		<range>2007-2013</range>
+	</instance>
+	<instance code="08123">
+		<range>2007-2013</range>
+	</instance>
+	<instance code="12069">
+		<range>2007-2013</range>
+	</instance>
+	<instance code="12073">
+		<range>2007-2013</range>
+	</instance>
+	<instance code="12097">
+		<range>2007-2013</range>
+	</instance>
+	<instance code="12111">
+		<range>2007-2013</range>
+	</instance>
+	<instance code="13051">
+		<range>2007-2013</range>
+	</instance>
+	<instance code="13063">
+		<range>2007-2013</range>
+	</instance>
+	<instance code="18057">
+		<range>2007-2013</range>
+	</instance>
+	<instance code="24027">
+		<range>2007-2013</range>
+	</instance>
+	<instance code="26077">
+		<range>2007-2013</range>
+	</instance>
+	<instance code="26139">
+		<range>2007-2013</range>
+	</instance>
+	<instance code="28049">
+		<range>2014-2017</range>
+	</instance>
+	<instance code="29077">
+		<range>2007-2013</range>
+	</instance>
+	<instance code="37063">
+		<range>2007-2013</range>
+	</instance>
+	<instance code="39099">
+		<range>2014-2017</range>
+	</instance>
+	<instance code="40027">
+		<range>2007-2013</range>
+	</instance>
+	<instance code="45051">
+		<range>2007-2013</range>
+	</instance>
+	<instance code="45063">
+		<range>2007-2013</range>
+	</instance>
+	<instance code="47149">
+		<range>2007-2013</range>
+	</instance>
+	<instance code="48027">
+		<range>2007-2013</range>
+	</instance>
+	<instance code="48039">
+		<range>2007-2013</range>
+	</instance>
+	<instance code="48303">
+		<range>2007-2013</range>
+	</instance>
+	<instance code="48479">
+		<range>2007-2013</range>
+	</instance>
+	<instance code="48491">
+		<range>2007-2013</range>
+	</instance>
+	<instance code="49011">
+		<range>2007-2013</range>
+	</instance>
+	<instance code="51107">
+		<range>2007-2013</range>
+	</instance>
+	<instance code="53035">
+		<range>2007-2013</range>
+	</instance>
+	<instance code="53067">
+		<range>2007-2013</range>
+	</instance>
+</missing>
+<missing var1="D69.V30" var2="D69.V9" flag="Not Applicable">
+	<instance code="01">
+		<range>2007-2014</range>
+	</instance>
+	<instance code="02">
+		<range>2007-2014</range>
+	</instance>
+	<instance code="03">
+		<range>2007-2014</range>
+	</instance>
+	<instance code="04">
+		<range>2007-2014</range>
+	</instance>
+	<instance code="05">
+		<range>2007-2014</range>
+	</instance>
+</missing>
+<missing var1="D69.V30" var2="D69.V9" flag="Not Applicable">
+	<instance code="06">
+		<range>2007-2014</range>
+	</instance>
+	<instance code="07">
+		<range>2007-2014</range>
+	</instance>
+	<instance code="08">
+		<range>2007-2014</range>
+	</instance>
+	<instance code="09">
+		<range>2007-2014</range>
+	</instance>
+	<instance code="10">
+		<range>2007-2014</range>
+	</instance>
+</missing>
+<missing var1="D69.V31" var2="D69.V9" flag="Not Applicable">
+	<instance code="01">
+		<range>2007-2014</range>
+	</instance>
+	<instance code="02">
+		<range>2007-2014</range>
+	</instance>
+	<instance code="03">
+		<range>2007-2014</range>
+	</instance>
+	<instance code="04">
+		<range>2007-2014</range>
+	</instance>
+	<instance code="05">
+		<range>2007-2014</range>
+	</instance>
+	<instance code="06">
+		<range>2007-2014</range>
+	</instance>
+</missing>
+<missing var1="D69.V31" var2="D69.V9" flag="Not Applicable">
+	<instance code="07">
+		<range>2007-2014</range>
+	</instance>
+	<instance code="08">
+		<range>2007-2014</range>
+	</instance>
+	<instance code="09">
+		<range>2007-2014</range>
+	</instance>
+	<instance code="10">
+		<range>2007-2014</range>
+	</instance>
+	<instance code="11">
+		<range>2007-2014</range>
+	</instance>
+</missing>
+<missing var1="D69.V32" var2="D69.V9" flag="Not Applicable">
+	<instance code="17">
+		<range>2007-2014</range>
+	</instance>
+	<instance code="18">
+		<range>2007-2014</range>
+	</instance>
+	<instance code="19">
+		<range>2007-2014</range>
+	</instance>
+	<instance code="20">
+		<range>2007-2014</range>
+	</instance>
+	<instance code="21">
+		<range>2007-2014</range>
+	</instance>
+	<instance code="22">
+		<range>2007-2014</range>
+	</instance>
+	<instance code="23">
+		<range>2007-2014</range>
+	</instance>
+	<instance code="24">
+		<range>2007-2014</range>
+	</instance>
+	<instance code="25">
+		<range>2007-2014</range>
+	</instance>
+	<instance code="26">
+		<range>2007-2014</range>
+	</instance>
+	<instance code="27">
+		<range>2007-2014</range>
+	</instance>
+	<instance code="28">
+		<range>2007-2014</range>
+	</instance>
+	<instance code="29">
+		<range>2007-2014</range>
+	</instance>
+	<instance code="30">
+		<range>2007-2014</range>
+	</instance>
+	<instance code="31">
+		<range>2007-2014</range>
+	</instance>
+	<instance code="32">
+		<range>2007-2014</range>
+	</instance>
+</missing>
+<missing var1="D69.V32" var2="D69.V9" flag="Not Applicable">
+	<instance code="33">
+		<range>2007-2014</range>
+	</instance>
+	<instance code="34">
+		<range>2007-2014</range>
+	</instance>
+	<instance code="35">
+		<range>2007-2014</range>
+	</instance>
+	<instance code="36">
+		<range>2007-2014</range>
+	</instance>
+	<instance code="37">
+		<range>2007-2014</range>
+	</instance>
+	<instance code="38">
+		<range>2007-2014</range>
+	</instance>
+	<instance code="39">
+		<range>2007-2014</range>
+	</instance>
+	<instance code="40">
+		<range>2007-2014</range>
+	</instance>
+	<instance code="41">
+		<range>2007-2014</range>
+	</instance>
+	<instance code="42">
+		<range>2007-2014</range>
+	</instance>
+	<instance code="43">
+		<range>2007-2014</range>
+	</instance>
+	<instance code="44">
+		<range>2007-2014</range>
+	</instance>
+	<instance code="45">
+		<range>2007-2014</range>
+	</instance>
+	<instance code="46">
+		<range>2007-2014</range>
+	</instance>
+	<instance code="47">
+		<range>2007-2014</range>
+	</instance>
+	<instance code="99">
+		<range>2007-2014</range>
+	</instance>
+</missing>
+<missing var1="D69.V42" var2="D69.V9" flag="Missing Race">
+	<instance code="NHOPI">
+		<range>2007-2016</range>
+	</instance>
+	<instance code="M">
+		<range>2007-2016</range>
+	</instance>
+	<instance code="A">
+		<range>2007-2016</range>
+	</instance>
+	<instance code="NA">
+		<range>2017-2023</range>
+	</instance>
+</missing>
+<missing var1="D69.V42" var2="D69.V9" flag="Missing Race">
+	<instance code="1002-5">
+		<range>2007-2016</range>
+	</instance>
+	<instance code="2054-5">
+		<range>2007-2016</range>
+	</instance>
+	<instance code="2106-3">
+		<range>2007-2016</range>
+	</instance>
+</missing>
+<missing var1="D69.V2" var2="D69.V9" flag="Missing Race">
+	<instance code="1002-5">
+		<range>2020-2024</range>
+	</instance>
+	<instance code="A-PI">
+		<range>2020-2024</range>
+	</instance>
+	<instance code="2054-5">
+		<range>2020-2024</range>
+	</instance>
+	<instance code="2106-3">
+		<range>2020-2024</range>
+	</instance>
+</missing>
+</dataset>
+<response>
+<request query-date="Dec 14, 2026 7:05:28 PM">
+<variable-selections>
+</variable-selections>
+<byvariables>
+	<variable code="D69.V9"/>
+	<variable code="D69.V42"/>
+</byvariables>
+<list-variables>
+</list-variables>
+<measure-selections>
+	<measure code="D69.M1"/>
+	<measure code="D69.M2"/>
+	<measure code="D69.M3"/>
+</measure-selections>
+<other-parameters>
+	<parameter code="O_show_totals" label="Show Totals" display="true">
+		<option value="true" label="True"/>
+		<option value="false" label="False"/>
+		<option value="disabled" label="Disabled"/>
+		<value>true</value>
+	</parameter>
+	<parameter code="O_show_zeros" label="Show Zero Values" display="true">
+		<option value="true" label="True"/>
+		<option value="false" label="False"/>
+		<option value="disabled" label="Disabled"/>
+		<value>false</value>
+	</parameter>
+	<parameter code="O_show_suppressed" label="Show Suppressed" display="true">
+		<option value="true" label="True"/>
+		<option value="false" label="False"/>
+		<option value="disabled" label="Disabled"/>
+		<value>false</value>
+	</parameter>
+	<parameter code="O_precision" label="Precision" display="false">
+		<option value="0" label="0"/>
+		<option value="1" label="1"/>
+		<option value="2" label="2"/>
+		<option value="3" label="3"/>
+		<option value="4" label="4"/>
+		<option value="5" label="5"/>
+		<option value="6" label="6"/>
+		<option value="7" label="7"/>
+		<option value="8" label="8"/>
+		<option value="9" label="9"/>
+		<value>2</value>
+	</parameter>
+	<parameter code="O_timeout" label="Data Access Timeout" display="false">
+		<option value="60" label="1"/>
+		<option value="120" label="2"/>
+		<option value="180" label="3"/>
+		<option value="240" label="4"/>
+		<option value="300" label="5"/>
+		<option value="360" label="6"/>
+		<option value="420" label="7"/>
+		<option value="480" label="8"/>
+		<option value="540" label="9"/>
+		<option value="600" label="10"/>
+		<option value="660" label="11"/>
+		<option value="720" label="12"/>
+		<option value="780" label="13"/>
+		<option value="840" label="14"/>
+		<option value="900" label="15"/>
+		<value>600</value>
+	</parameter>
+	<parameter code="O_groups_count" label="Groups" display="false">
+		<option value="2" label="Two"/>
+		<option value="3" label="Three"/>
+		<option value="4" label="Four"/>
+		<option value="5" label="Five"/>
+		<option value="6" label="Six"/>
+		<option value="7" label="Seven"/>
+		<option value="8" label="Eight"/>
+		<option value="9" label="Nine"/>
+		<option value="10" label="Ten"/>
+		<value>4</value>
+	</parameter>
+	<parameter code="O_groups_methods" label="Group Breaks Method" display="false">
+		<option value="QUANTILE" label="Quantile"/>
+		<option value="EQUAL" label="Equal Interval"/>
+		<value>QUANTILE</value>
+	</parameter>
+	<parameter code="O_rate_per" label="Calculate Rates Per" display="true">
+		<option value="1000" label="1,000"/>
+		<option value="100000" label="100,000"/>
+		<value>1000</value>
+	</parameter>
+	<parameter code="O_V19_fmode" display="false">
+		<value>freg</value>
+	</parameter>
+	<parameter code="O_oe_gestation" display="false">
+		<value>D69.V31</value>
+	</parameter>
+	<parameter code="O_javascript" display="false">
+		<value>off</value>
+	</parameter>
+	<parameter code="O_V10_fmode" display="false">
+		<value>freg</value>
+	</parameter>
+	<parameter code="O_oc-sect1-request" display="false">
+		<value></value>
+	</parameter>
+	<parameter code="O_title" display="false">
+		<value></value>
+	</parameter>
+	<parameter code="O_gestation" display="false">
+		<value>D69.V24</value>
+	</parameter>
+	<parameter code="O_export-format" display="false">
+		<value>xls</value>
+	</parameter>
+	<parameter code="O_location" display="false">
+		<value>D69.V10</value>
+	</parameter>
+	<parameter code="O_icd" display="false">
+		<value>D69.V16</value>
+	</parameter>
+	<parameter code="O_V16_fmode" display="false">
+		<value>freg</value>
+	</parameter>
+	<parameter code="O_V26_fmode" display="false">
+		<value>freg</value>
+	</parameter>
+	<parameter code="O_labels_opt" display="false">
+		<value>false</value>
+	</parameter>
+	<parameter code="O_show_rank" display="false">
+		<value>false</value>
+	</parameter>
+	<parameter code="O_groups" display="false">
+		<value>false</value>
+	</parameter>
+</other-parameters>
+<request-parameters>
+	<parameter>
+		<name>B_1</name>
+		<value>D69.V9</value>
+	</parameter>
+	<parameter>
+		<name>B_2</name>
+		<value>D69.V42</value>
+	</parameter>
+	<parameter>
+		<name>B_3</name>
+		<value>*None*</value>
+	</parameter>
+	<parameter>
+		<name>B_4</name>
+		<value>*None*</value>
+	</parameter>
+	<parameter>
+		<name>B_5</name>
+		<value>*None*</value>
+	</parameter>
+	<parameter>
+		<name>M_1</name>
+		<value>D69.M1</value>
+		<value>D69.M1</value>
+	</parameter>
+	<parameter>
+		<name>M_2</name>
+		<value>D69.M2</value>
+		<value>D69.M2</value>
+	</parameter>
+	<parameter>
+		<name>M_3</name>
+		<value>D69.M3</value>
+		<value>D69.M3</value>
+	</parameter>
+	<parameter>
+		<name>V_D69.V1</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D69.V11</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D69.V12</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D69.V13</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D69.V15</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D69.V18</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D69.V2</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D69.V20</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D69.V21</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D69.V22</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D69.V24</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D69.V25</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D69.V3</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D69.V30</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D69.V31</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D69.V32</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D69.V4</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D69.V42</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D69.V5</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D69.V6</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D69.V7</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D69.V8</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D69.V9</name>
+		<value>*All*</value>
+	</parameter>
+</request-parameters>
+</request>
+<other-parameters>
+	<parameter code="O_show_totals" label="Show Totals" display="true">
+		<option value="true" label="True"/>
+		<option value="false" label="False"/>
+		<option value="disabled" label="Disabled"/>
+		<value>true</value>
+	</parameter>
+	<parameter code="O_show_zeros" label="Show Zero Values" display="true">
+		<option value="true" label="True"/>
+		<option value="false" label="False"/>
+		<option value="disabled" label="Disabled"/>
+		<value>false</value>
+	</parameter>
+	<parameter code="O_show_suppressed" label="Show Suppressed" display="true">
+		<option value="true" label="True"/>
+		<option value="false" label="False"/>
+		<option value="disabled" label="Disabled"/>
+		<value>false</value>
+	</parameter>
+	<parameter code="O_precision" label="Precision" display="false">
+		<option value="0" label="0"/>
+		<option value="1" label="1"/>
+		<option value="2" label="2"/>
+		<option value="3" label="3"/>
+		<option value="4" label="4"/>
+		<option value="5" label="5"/>
+		<option value="6" label="6"/>
+		<option value="7" label="7"/>
+		<option value="8" label="8"/>
+		<option value="9" label="9"/>
+		<value>2</value>
+	</parameter>
+	<parameter code="O_timeout" label="Data Access Timeout" display="false">
+		<option value="60" label="1"/>
+		<option value="120" label="2"/>
+		<option value="180" label="3"/>
+		<option value="240" label="4"/>
+		<option value="300" label="5"/>
+		<option value="360" label="6"/>
+		<option value="420" label="7"/>
+		<option value="480" label="8"/>
+		<option value="540" label="9"/>
+		<option value="600" label="10"/>
+		<option value="660" label="11"/>
+		<option value="720" label="12"/>
+		<option value="780" label="13"/>
+		<option value="840" label="14"/>
+		<option value="900" label="15"/>
+		<value>600</value>
+	</parameter>
+	<parameter code="O_groups_count" label="Groups" display="false">
+		<option value="2" label="Two"/>
+		<option value="3" label="Three"/>
+		<option value="4" label="Four"/>
+		<option value="5" label="Five"/>
+		<option value="6" label="Six"/>
+		<option value="7" label="Seven"/>
+		<option value="8" label="Eight"/>
+		<option value="9" label="Nine"/>
+		<option value="10" label="Ten"/>
+		<value>4</value>
+	</parameter>
+	<parameter code="O_groups_methods" label="Group Breaks Method" display="false">
+		<option value="QUANTILE" label="Quantile"/>
+		<option value="EQUAL" label="Equal Interval"/>
+		<value>QUANTILE</value>
+	</parameter>
+	<parameter code="O_rate_per" label="Calculate Rates Per" display="true">
+		<option value="1000" label="1,000"/>
+		<option value="100000" label="100,000"/>
+		<value>1000</value>
+	</parameter>
+	<parameter code="O_V19_fmode" display="false">
+		<value>freg</value>
+	</parameter>
+	<parameter code="O_oe_gestation" display="false">
+		<value>D69.V31</value>
+	</parameter>
+	<parameter code="O_javascript" display="false">
+		<value>off</value>
+	</parameter>
+	<parameter code="O_V10_fmode" display="false">
+		<value>freg</value>
+	</parameter>
+	<parameter code="O_oc-sect1-request" display="false">
+		<value></value>
+	</parameter>
+	<parameter code="O_title" display="false">
+		<value></value>
+	</parameter>
+	<parameter code="O_gestation" display="false">
+		<value>D69.V24</value>
+	</parameter>
+	<parameter code="O_export-format" display="false">
+		<value>xls</value>
+	</parameter>
+	<parameter code="O_location" display="false">
+		<value>D69.V10</value>
+	</parameter>
+	<parameter code="O_icd" display="false">
+		<value>D69.V16</value>
+	</parameter>
+	<parameter code="O_V16_fmode" display="false">
+		<value>freg</value>
+	</parameter>
+	<parameter code="O_V26_fmode" display="false">
+		<value>freg</value>
+	</parameter>
+	<parameter code="O_labels_opt" display="false">
+		<value>false</value>
+	</parameter>
+	<parameter code="O_show_rank" display="false">
+		<value>false</value>
+	</parameter>
+	<parameter code="O_groups" display="false">
+		<value>false</value>
+	</parameter>
+	<parameter code="O_labels_quick" display="false">
+		<value>false</value>
+	</parameter>
+</other-parameters>
+<measure-selections>
+	<measure code="D69.M1" min="0" max="414,192" minNtNz="83" maxNtNz="29,153" minNtWz="0" maxNtWz="29,153" minWtNz="83" maxWtNz="414,192"/>
+	<measure code="D69.M2" min="0" max="70,010,470" minNtNz="11,580" maxNtNz="4,316,233" minNtWz="0" maxNtWz="4,316,233" minWtNz="11,580" maxWtNz="70,010,470"/>
+	<measure code="D69.M3" min="0.00" max="10.54" minNtNz="3.36" maxNtNz="10.54" minNtWz="0.00" maxNtWz="10.54" minWtNz="3.36" maxWtNz="10.54"/>
+</measure-selections>
+<measure-selections-all>
+	<measure code="D69.M1"/>
+	<measure code="D69.M2"/>
+	<measure code="D69.M3"/>
+</measure-selections-all>
+<data-table show-all-labels="false">
+<r><c l="2007" r="2"/><c l="Not Available"/><c v="29,153"/><c v="4,316,233"/><c v="6.75"/></r>
+<r><c c="1"/><c dt="29,153"/><c dt="4,316,233"/><c dt="6.75"/></r>
+<r><c l="2008" r="2"/><c l="Not Available"/><c v="28,075"/><c v="4,247,726"/><c v="6.61"/></r>
+<r><c c="1"/><c dt="28,075"/><c dt="4,247,726"/><c dt="6.61"/></r>
+<r><c l="2009" r="2"/><c l="Not Available"/><c v="26,408"/><c v="4,130,665"/><c v="6.39"/></r>
+<r><c c="1"/><c dt="26,408"/><c dt="4,130,665"/><c dt="6.39"/></r>
+<r><c l="2010" r="2"/><c l="Not Available"/><c v="24,572"/><c v="3,999,386"/><c v="6.14"/></r>
+<r><c c="1"/><c dt="24,572"/><c dt="3,999,386"/><c dt="6.14"/></r>
+<r><c l="2011" r="2"/><c l="Not Available"/><c v="24,001"/><c v="3,953,590"/><c v="6.07"/></r>
+<r><c c="1"/><c dt="24,001"/><c dt="3,953,590"/><c dt="6.07"/></r>
+<r><c l="2012" r="2"/><c l="Not Available"/><c v="23,654"/><c v="3,952,841"/><c v="5.98"/></r>
+<r><c c="1"/><c dt="23,654"/><c dt="3,952,841"/><c dt="5.98"/></r>
+<r><c l="2013" r="2"/><c l="Not Available"/><c v="23,446"/><c v="3,932,181"/><c v="5.96"/></r>
+<r><c c="1"/><c dt="23,446"/><c dt="3,932,181"/><c dt="5.96"/></r>
+<r><c l="2014" r="2"/><c l="Not Available"/><c v="23,211"/><c v="3,988,076"/><c v="5.82"/></r>
+<r><c c="1"/><c dt="23,211"/><c dt="3,988,076"/><c dt="5.82"/></r>
+<r><c l="2015" r="2"/><c l="Not Available"/><c v="23,458"/><c v="3,978,497"/><c v="5.90"/></r>
+<r><c c="1"/><c dt="23,458"/><c dt="3,978,497"/><c dt="5.90"/></r>
+<r><c l="2016" r="2"/><c l="Not Available"/><c v="23,157"/><c v="3,945,875"/><c v="5.87"/></r>
+<r><c c="1"/><c dt="23,157"/><c dt="3,945,875"/><c dt="5.87"/></r>
+<r><c l="2017" r="7"/><c l="American Indian or Alaska Native"/><c v="314"/><c v="36,382"/><c v="8.63"/></r>
+<r><c l="Asian"/><c v="1,079"/><c v="270,208"/><c v="3.99"/></r>
+<r><c l="Black or African American"/><c v="6,598"/><c v="626,027"/><c v="10.54"/></r>
+<r><c l="Native Hawaiian or Other Pacific Islander"/><c v="83"/><c v="11,580"/><c v="7.17"/></r>
+<r><c l="White"/><c v="13,593"/><c v="2,812,267"/><c v="4.83"/></r>
+<r><c l="More than one race"/><c v="673"/><c v="99,036"/><c v="6.80"/></r>
+<r><c c="1"/><c dt="22,341"/><c dt="3,855,500"/><c dt="5.79"/></r>
+<r><c l="2018" r="7"/><c l="American Indian or Alaska Native"/><c v="281"/><c v="36,484"/><c v="7.70"/></r>
+<r><c l="Asian"/><c v="964"/><c v="252,885"/><c v="3.81"/></r>
+<r><c l="Black or African American"/><c v="6,307"/><c v="600,933"/><c v="10.50"/></r>
+<r><c l="Native Hawaiian or Other Pacific Islander"/><c v="104"/><c v="12,401"/><c v="8.39"/></r>
+<r><c l="White"/><c v="13,158"/><c v="2,788,439"/><c v="4.72"/></r>
+<r><c l="More than one race"/><c v="684"/><c v="100,570"/><c v="6.80"/></r>
+<r><c c="1"/><c dt="21,498"/><c dt="3,791,712"/><c dt="5.67"/></r>
+<r><c l="2019" r="7"/><c l="American Indian or Alaska Native"/><c v="277"/><c v="36,381"/><c v="7.61"/></r>
+<r><c l="Asian"/><c v="885"/><c v="252,099"/><c v="3.51"/></r>
+<r><c l="Black or African American"/><c v="6,257"/><c v="600,281"/><c v="10.42"/></r>
+<r><c l="Native Hawaiian or Other Pacific Islander"/><c v="100"/><c v="12,936"/><c v="7.73"/></r>
+<r><c l="White"/><c v="12,787"/><c v="2,744,570"/><c v="4.66"/></r>
+<r><c l="More than one race"/><c v="622"/><c v="101,273"/><c v="6.14"/></r>
+<r><c c="1"/><c dt="20,927"/><c dt="3,747,540"/><c dt="5.58"/></r>
+<r><c l="2020" r="7"/><c l="American Indian or Alaska Native"/><c v="270"/><c v="35,173"/><c v="7.68"/></r>
+<r><c l="Asian"/><c v="779"/><c v="231,789"/><c v="3.36"/></r>
+<r><c l="Black or African American"/><c v="5,862"/><c v="584,979"/><c v="10.02"/></r>
+<r><c l="Native Hawaiian or Other Pacific Islander"/><c v="87"/><c v="12,782"/><c v="6.81"/></r>
+<r><c l="White"/><c v="11,923"/><c v="2,647,430"/><c v="4.50"/></r>
+<r><c l="More than one race"/><c v="658"/><c v="101,494"/><c v="6.48"/></r>
+<r><c c="1"/><c dt="19,578"/><c dt="3,613,647"/><c dt="5.42"/></r>
+<r><c l="2021" r="7"/><c l="American Indian or Alaska Native"/><c v="244"/><c v="34,856"/><c v="7.00"/></r>
+<r><c l="Asian"/><c v="893"/><c v="227,086"/><c v="3.93"/></r>
+<r><c l="Black or African American"/><c v="5,834"/><c v="577,041"/><c v="10.11"/></r>
+<r><c l="Native Hawaiian or Other Pacific Islander"/><c v="87"/><c v="13,200"/><c v="6.59"/></r>
+<r><c l="White"/><c v="12,236"/><c v="2,707,978"/><c v="4.52"/></r>
+<r><c l="More than one race"/><c v="634"/><c v="104,131"/><c v="6.09"/></r>
+<r><c c="1"/><c dt="19,928"/><c dt="3,664,292"/><c dt="5.44"/></r>
+<r><c l="2022" r="7"/><c l="American Indian or Alaska Native"/><c v="288"/><c v="35,801"/><c v="8.04"/></r>
+<r><c l="Asian"/><c v="883"/><c v="232,736"/><c v="3.79"/></r>
+<r><c l="Black or African American"/><c v="5,991"/><c v="573,922"/><c v="10.44"/></r>
+<r><c l="Native Hawaiian or Other Pacific Islander"/><c v="115"/><c v="14,583"/><c v="7.89"/></r>
+<r><c l="White"/><c v="12,611"/><c v="2,705,157"/><c v="4.66"/></r>
+<r><c l="More than one race"/><c v="689"/><c v="105,559"/><c v="6.53"/></r>
+<r><c c="1"/><c dt="20,577"/><c dt="3,667,758"/><c dt="5.61"/></r>
+<r><c l="2023" r="7"/><c l="American Indian or Alaska Native"/><c v="290"/><c v="35,114"/><c v="8.26"/></r>
+<r><c l="Asian"/><c v="857"/><c v="229,215"/><c v="3.74"/></r>
+<r><c l="Black or African American"/><c v="5,844"/><c v="554,733"/><c v="10.53"/></r>
+<r><c l="Native Hawaiian or Other Pacific Islander"/><c v="109"/><c v="14,134"/><c v="7.71"/></r>
+<r><c l="White"/><c v="12,410"/><c v="2,656,645"/><c v="4.67"/></r>
+<r><c l="More than one race"/><c v="651"/><c v="106,176"/><c v="6.13"/></r>
+<r><c c="1"/><c dt="20,162"/><c dt="3,596,017"/><c dt="5.61"/></r>
+<r><c l="2024" r="7"/><c l="American Indian or Alaska Native"/><c v="295"/><c v="35,265"/><c v="8.37"/></r>
+<r><c l="Asian"/><c v="953"/><c v="241,408"/><c v="3.95"/></r>
+<r><c l="Black or African American"/><c v="5,652"/><c v="538,235"/><c v="10.50"/></r>
+<r><c l="Native Hawaiian or Other Pacific Islander"/><c v="99"/><c v="14,358"/><c v="6.90"/></r>
+<r><c l="White"/><c v="12,362"/><c v="2,690,057"/><c v="4.60"/></r>
+<r><c l="More than one race"/><c v="689"/><c v="109,611"/><c v="6.29"/></r>
+<r><c c="1"/><c dt="20,048"/><c dt="3,628,934"/><c dt="5.52"/></r>
+<r><c c="2"/><c dt="414,192"/><c dt="70,010,470"/><c dt="5.92"/></r>
+</data-table>
+<flags>
+<flag oncount="true">Missing Race</flag>
+</flags>
+<options>
+<other-parameters>
+	<parameter code="O_show_totals" label="Show Totals" display="true">
+		<option value="true" label="True"/>
+		<option value="false" label="False"/>
+		<option value="disabled" label="Disabled"/>
+		<value>true</value>
+	</parameter>
+	<parameter code="O_show_zeros" label="Show Zero Values" display="true">
+		<option value="true" label="True"/>
+		<option value="false" label="False"/>
+		<option value="disabled" label="Disabled"/>
+		<value>false</value>
+	</parameter>
+	<parameter code="O_show_suppressed" label="Show Suppressed" display="true">
+		<option value="true" label="True"/>
+		<option value="false" label="False"/>
+		<option value="disabled" label="Disabled"/>
+		<value>false</value>
+	</parameter>
+	<parameter code="O_precision" label="Precision" display="false">
+		<option value="0" label="0"/>
+		<option value="1" label="1"/>
+		<option value="2" label="2"/>
+		<option value="3" label="3"/>
+		<option value="4" label="4"/>
+		<option value="5" label="5"/>
+		<option value="6" label="6"/>
+		<option value="7" label="7"/>
+		<option value="8" label="8"/>
+		<option value="9" label="9"/>
+		<value>2</value>
+	</parameter>
+	<parameter code="O_timeout" label="Data Access Timeout" display="false">
+		<option value="60" label="1"/>
+		<option value="120" label="2"/>
+		<option value="180" label="3"/>
+		<option value="240" label="4"/>
+		<option value="300" label="5"/>
+		<option value="360" label="6"/>
+		<option value="420" label="7"/>
+		<option value="480" label="8"/>
+		<option value="540" label="9"/>
+		<option value="600" label="10"/>
+		<option value="660" label="11"/>
+		<option value="720" label="12"/>
+		<option value="780" label="13"/>
+		<option value="840" label="14"/>
+		<option value="900" label="15"/>
+		<value>600</value>
+	</parameter>
+	<parameter code="O_groups_count" label="Groups" display="false">
+		<option value="2" label="Two"/>
+		<option value="3" label="Three"/>
+		<option value="4" label="Four"/>
+		<option value="5" label="Five"/>
+		<option value="6" label="Six"/>
+		<option value="7" label="Seven"/>
+		<option value="8" label="Eight"/>
+		<option value="9" label="Nine"/>
+		<option value="10" label="Ten"/>
+		<value>4</value>
+	</parameter>
+	<parameter code="O_groups_methods" label="Group Breaks Method" display="false">
+		<option value="QUANTILE" label="Quantile"/>
+		<option value="EQUAL" label="Equal Interval"/>
+		<value>QUANTILE</value>
+	</parameter>
+	<parameter code="O_rate_per" label="Calculate Rates Per" display="true">
+		<option value="1000" label="1,000"/>
+		<option value="100000" label="100,000"/>
+		<value>1000</value>
+	</parameter>
+	<parameter code="O_V19_fmode" display="false">
+		<value>freg</value>
+	</parameter>
+	<parameter code="O_oe_gestation" display="false">
+		<value>D69.V31</value>
+	</parameter>
+	<parameter code="O_javascript" display="false">
+		<value>off</value>
+	</parameter>
+	<parameter code="O_V10_fmode" display="false">
+		<value>freg</value>
+	</parameter>
+	<parameter code="O_oc-sect1-request" display="false">
+		<value></value>
+	</parameter>
+	<parameter code="O_title" display="false">
+		<value></value>
+	</parameter>
+	<parameter code="O_gestation" display="false">
+		<value>D69.V24</value>
+	</parameter>
+	<parameter code="O_export-format" display="false">
+		<value>xls</value>
+	</parameter>
+	<parameter code="O_location" display="false">
+		<value>D69.V10</value>
+	</parameter>
+	<parameter code="O_icd" display="false">
+		<value>D69.V16</value>
+	</parameter>
+	<parameter code="O_V16_fmode" display="false">
+		<value>freg</value>
+	</parameter>
+	<parameter code="O_V26_fmode" display="false">
+		<value>freg</value>
+	</parameter>
+	<parameter code="O_labels_opt" display="false">
+		<value>false</value>
+	</parameter>
+	<parameter code="O_show_rank" display="false">
+		<value>false</value>
+	</parameter>
+	<parameter code="O_groups" display="false">
+		<value>false</value>
+	</parameter>
+	<parameter code="O_labels_quick" display="false">
+		<value>false</value>
+	</parameter>
+</other-parameters>
+<measure-selections-show>
+	<measure code="D69.M1"/>
+	<measure code="D69.M2"/>
+	<measure code="D69.M3"/>
+</measure-selections-show>
+<groups>
+</groups>
+</options>
+<footnotes>
+</footnotes>
+<caveats>
+<caveat><![CDATA['Missing Race' appears when Single Race categories are not available for births before year 
+				2017.  Maternal race data for years before 2017 are recoded to the Single Race 
+				category "Not Available".  <a href="/wonder/help/lbd.html#About-Single-Race" target="WONDER_Help" onclick="setfocus('WONDER_Help')">More information.</a>]]></caveat>
+<caveat><![CDATA[Infant deaths are weighted so numbers may not exactly add to totals due to 
+				rounding. <a href="/wonder/help/lbd.html#WeightFactors-Totals" target="WONDER_Help" onclick="setfocus('WONDER_Help')">More information.</a>]]></caveat>
+<caveat><![CDATA[Note that there may be slight differences in the number of infant deaths when comparing the 
+					Linked Birth / Death Records to the other vital statistics.
+					<a href="/wonder/help/lbd.html#Weight Factors" target="WONDER_Help" onclick="setfocus('WONDER_Help')">More information.</a>]]></caveat>
+<caveat><![CDATA[Single Race categories are not available for births before year 2017.  Maternal single race data 
+				for years before 2017 are recoded to the Single Race category "Not Available".  <a href="/wonder/help/lbd.html#About-Single-Race" target="WONDER_Help" onclick="setfocus('WONDER_Help')">More information.</a>]]></caveat>
+<caveat><![CDATA[On August 5, 2020, the 2017 death rates and the number of live births by Mother's Single Race were corrected. <a href="/wonder/help/lbd.html#Errata-2017-Maternal-Single-Race" target="WONDER_Help" onclick="setfocus('WONDER_Help')">More information.</a>]]></caveat>
+</caveats>
+</response>
+<message>Rows with zero Deaths are hidden, but the Births values in those rows are included in the totals. Use Quick Options above to show zero rows.</message>
+<tabs2>
+	<tab label="Request Form" status="closed" target="request" title="Click to see the request page"/>
+	<tab label="Results" status="open" target="results" title="Click to see the results table"/>
+	<tab label="Map" status="closed" target="map" title="Click to create maps"/>
+	<tab label="Chart" status="closed" target="chart" title="Click to create charts"/>
+	<tab label="About" status="closed" target="about" title="Information about this dataset"/>
+</tabs2>
+<thisfile>/wonder/templates/xsl/table_response.xsl</thisfile>
+</page>

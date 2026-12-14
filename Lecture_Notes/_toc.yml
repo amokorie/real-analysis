@@ -1,0 +1,11 @@
+format: jb-book
+root: index
+parts:
+  - caption: "The Book"
+    chapters:
+      - file: ch01/00-overview
+        sections:
+          - file: ch01/01-sets-and-functions
+  - caption: "Appendices"
+    chapters:
+      - file: appendices/bibliography

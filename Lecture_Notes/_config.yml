@@ -1,0 +1,48 @@
+# Jupyter Book configuration for the MTSC 461 e-text.
+title: "Introduction to Real Analysis with Data Science Applications"
+author: "Azubuike Okorie"
+copyright: "2026"
+logo: ""
+only_build_toc_files: true
+
+execute:
+  execute_notebooks: "off"   # Markdown chapters show code with pre-verified output
+
+bibtex_bibfiles:
+  - references.bib
+
+sphinx:
+  config:
+    bibtex_reference_style: author_year
+    html_show_copyright: false
+    mathjax3_config:
+      tex:
+        macros:
+          N: "\\mathbb{N}"
+          Z: "\\mathbb{Z}"
+          Q: "\\mathbb{Q}"
+          R: "\\mathbb{R}"
+  extra_extensions:
+    - sphinx_proof
+
+parse:
+  myst_enable_extensions:
+    - amsmath
+    - colon_fence
+    - deflist
+    - dollarmath
+    - linkify
+    - substitution
+
+html:
+  use_repository_button: true
+  home_page_in_navbar: true
+  extra_css: []
+
+repository:
+  url: https://github.com/amokorie/real-analysis
+  path_to_book: Lecture_Notes
+  branch: main
+
+launch_buttons:
+  colab_url: "https://colab.research.google.com"
