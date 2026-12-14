@@ -7,8 +7,9 @@ Course datasets come from the course plan file (`mtsc_461_course_modules_schedul
 | Dataset | Source URL | Used in | Status |
 |---|---|---|---|
 | CDC WONDER Linked Birth / Infant Death Records, 2007–2024 (D69), national totals by year × mother's single race and × bridged race/Hispanic origin | https://wonder.cdc.gov/lbd-current.html | §1.1 lecture (`Lecture_Notes/ch01/data/cdc_wonder_infant_mortality_2007_2024.xlsx`) | Downloaded 2026-12-14 via the WONDER API; CDC data use restrictions accepted with your approval (https://wonder.cdc.gov/datause.html) |
-| NOAA GHCN-Daily | https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily ; https://registry.opendata.aws/noaa-ghcn/ | Planned: Ch. 2–5 | Not yet downloaded |
-| FRED CPIAUCSL (CPI) and SP500 | https://fred.stlouisfed.org/series/CPIAUCSL ; https://fred.stlouisfed.org/series/SP500 | Planned: Ch. 3–5 | Not yet downloaded |
+| NOAA GHCN-Daily, station USW00013874 (Atlanta Hartsfield–Jackson), daily TMAX/TMIN/PRCP 2015–2024 and annual extremes 1930–2024 | https://noaa-ghcn-pds.s3.amazonaws.com/csv/by_station/USW00013874.csv | Ch. 2 (`ch02/data/noaa_ghcnd_atlanta_USW00013874.xlsx`), Ch. 3 §3.3–3.4 (copy in `ch03/data/`) | Downloaded 2026-12-14 (GHCN-Daily v3.35-upd-2026121318). U.S. government data; cite Menne et al. 2012 |
+| FRED CPIAUCSL (CPI-U, all items, seasonally adjusted, monthly 1947-01 to 2026-11) | https://fred.stlouisfed.org/series/CPIAUCSL | Ch. 3 §3.5–3.7 (`ch03/data/fred_cpiaucsl_1947_2026.xlsx`) | Downloaded 2026-12-14. Public domain (BLS). 2025-10 is blank in FRED |
+| FRED SP500 (S&P 500 daily close) | https://fred.stlouisfed.org/series/SP500 | Named in the course plan | **Not redistributed.** FRED shows it as copyrighted by S&P Dow Jones Indices, "reproduction ... prohibited except with prior written permission", and offers only 10 years. Code may download it at run time for personal use; no .xlsx copy is shipped in the public e-text |
 
 **Limit to note:** the CDC WONDER API returns national data only for vital statistics. State or county tables must be exported by hand from the WONDER web form (https://wonder.cdc.gov/wonder/help/wonder-api.html).
 

@@ -15,6 +15,15 @@ parts:
           - file: ch02/03-completeness-property
           - file: ch02/04-applications-of-supremum
           - file: ch02/05-intervals
+      - file: ch03/00-overview
+        sections:
+          - file: ch03/01-sequences-and-limits
+          - file: ch03/02-limit-theorems
+          - file: ch03/03-monotone-sequences
+          - file: ch03/04-subsequences-bolzano-weierstrass
+          - file: ch03/05-cauchy-criterion
+          - file: ch03/06-properly-divergent
+          - file: ch03/07-infinite-series
   - caption: "Appendices"
     chapters:
       - file: appendices/bibliography
