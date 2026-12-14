@@ -8,6 +8,13 @@ parts:
           - file: ch01/01-sets-and-functions
           - file: ch01/02-mathematical-induction
           - file: ch01/03-finite-and-infinite-sets
+      - file: ch02/00-overview
+        sections:
+          - file: ch02/01-algebraic-and-order-properties
+          - file: ch02/02-absolute-value-and-real-line
+          - file: ch02/03-completeness-property
+          - file: ch02/04-applications-of-supremum
+          - file: ch02/05-intervals
   - caption: "Appendices"
     chapters:
       - file: appendices/bibliography
