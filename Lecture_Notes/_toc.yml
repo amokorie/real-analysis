@@ -6,6 +6,8 @@ parts:
       - file: ch01/00-overview
         sections:
           - file: ch01/01-sets-and-functions
+          - file: ch01/02-mathematical-induction
+          - file: ch01/03-finite-and-infinite-sets
   - caption: "Appendices"
     chapters:
       - file: appendices/bibliography
