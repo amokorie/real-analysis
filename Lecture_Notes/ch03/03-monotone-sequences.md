@@ -1,5 +1,19 @@
 # 3.3 · Monotone Sequences
 
+<!--PHOTO-->
+```{figure} figures/photo_0303.jpg
+:alt: Airliners at the gates of Hartsfield-Jackson Atlanta International Airport at sunset
+:width: 53%
+:align: center
+
+Photo: Harrison Keely, CC BY 4.0, via Wikimedia Commons.
+```
+<!--/PHOTO-->
+
+
+
+
+
 The limit theorems of Section 3.2 need limits that already exist. This section gives the first test that proves a limit exists *without knowing its value*: a sequence that only moves in one direction and cannot pass a fixed bound must converge. The proof is a direct use of the Completeness Property. It handles recursively defined sequences, such as square-root algorithms, and it produces the number $e$.
 
 ## 3.3.0 Objectives

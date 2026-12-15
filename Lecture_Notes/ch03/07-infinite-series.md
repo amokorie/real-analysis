@@ -1,5 +1,19 @@
 # 3.7 · Introduction to Infinite Series
 
+<!--PHOTO-->
+```{figure} figures/photo_0307.jpg
+:alt: A glass jar holding a few coins
+:width: 40%
+:align: center
+
+Photo: Free Images, CC BY 2.0, via Wikimedia Commons.
+```
+<!--/PHOTO-->
+
+
+
+
+
 An infinite series is a running total that never stops: $x_1 + x_2 + x_3 + \cdots$. We cannot add infinitely many numbers, but we can add the first $n$ and ask whether these partial sums converge. So a series is just a sequence of partial sums, and everything in this chapter applies to it. Series appear whenever small amounts accumulate: present values of payment streams, cumulative growth, probabilities, and error bounds.
 
 ## 3.7.0 Objectives

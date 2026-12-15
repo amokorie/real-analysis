@@ -1,5 +1,19 @@
 # 2.4 · Applications of the Supremum Property
 
+<!--PHOTO-->
+```{figure} figures/photo_0204.jpg
+:alt: The Atlanta skyline seen from a highway
+:width: 60%
+:align: center
+
+Photo: Marc Merlin, CC BY-SA 4.0, via Wikimedia Commons.
+```
+<!--/PHOTO-->
+
+
+
+
+
 The Completeness Property is short, but it has strong consequences. This section uses it to prove four facts used throughout analysis: suprema of functions behave well under addition; the natural numbers are unbounded (the **Archimedean Property**); $\sqrt 2$ exists as a real number; and rational numbers lie between any two real numbers (**density**).
 
 ## 2.4.0 Objectives

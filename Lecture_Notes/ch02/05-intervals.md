@@ -1,5 +1,17 @@
 # 2.5 · Intervals
 
+<!--PHOTO-->
+```{figure} figures/photo_0205.jpg
+:alt: Drawing of Celsius and Fahrenheit thermometer scales marked in degree intervals
+:width: 30%
+:align: center
+
+Photo: Pearson Scott Foresman, public domain, via Wikimedia Commons.
+```
+<!--/PHOTO-->
+
+
+
 Intervals are the simplest sets of real numbers. In data work they show up as bins, confidence intervals and measurement tolerances. This section names the kinds of intervals, proves a characterization of intervals, and proves the **Nested Intervals Property**: a shrinking chain of closed bounded intervals always has a common point. Two consequences follow. Every real number has a decimal expansion, and $\R$ is **uncountable**.
 
 ## 2.5.0 Objectives

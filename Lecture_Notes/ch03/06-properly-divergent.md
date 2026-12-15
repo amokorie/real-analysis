@@ -1,5 +1,19 @@
 # 3.6 · Properly Divergent Sequences
 
+<!--PHOTO-->
+```{figure} figures/photo_0306.jpg
+:alt: Fuel pump nozzles and grade buttons at a gas station
+:width: 53%
+:align: center
+
+Photo: Tony Webster, CC BY 2.0, via Wikimedia Commons.
+```
+<!--/PHOTO-->
+
+
+
+
+
 Some divergent sequences wander, like $(-1)^n$. Others diverge in a definite direction: they eventually exceed every bound. Prices over the long run, the harmonic numbers $H_n$, and populations under constant growth are examples. This section defines "tending to $+\infty$" precisely and gives tools to prove it.
 
 ## 3.6.0 Objectives

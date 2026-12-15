@@ -1,5 +1,19 @@
 # 3.2 · Limit Theorems
 
+<!--PHOTO-->
+```{figure} figures/photo_0302.jpg
+:alt: A maternity hospital building with a statue of a mother and child at the entrance
+:width: 60%
+:align: center
+
+Photo: Theindigochxld, CC BY-SA 4.0, via Wikimedia Commons.
+```
+<!--/PHOTO-->
+
+
+
+
+
 Proving every limit straight from the $\varepsilon$–$K$ definition would be slow. This section proves a toolkit once, so it can be used everywhere: convergent sequences are bounded; limits respect sums, products, quotients and inequalities; a sequence squeezed between two sequences with the same limit has that limit; and ratios of successive terms can show that a sequence tends to $0$.
 
 ## 3.2.0 Objectives

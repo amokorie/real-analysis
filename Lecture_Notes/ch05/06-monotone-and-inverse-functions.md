@@ -1,5 +1,17 @@
 # 5.6 · Monotone and Inverse Functions
 
+<!--PHOTO-->
+```{figure} figures/photo_0506.jpg
+:alt: Raindrops falling into a puddle
+:width: 60%
+:align: center
+
+Photo: KNOW MALTA by Peter Grima, CC BY-SA 2.0, via Wikimedia Commons.
+```
+<!--/PHOTO-->
+
+
+
 Running totals, running records and cumulative distributions never go down: they are **monotone** functions. This section shows that monotone functions are well behaved in a precise sense. They have one-sided limits everywhere, their only possible discontinuities are jumps, and they have at most countably many jumps. When a continuous function is strictly monotone on an interval, it has an inverse function, and the inverse is also continuous. This gives roots $x^{1/n}$, and in data it answers questions such as "by which day had half of the year's rain fallen?"
 
 ## 5.6.0 Objectives

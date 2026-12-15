@@ -1,5 +1,19 @@
 # 5.1 · Continuous Functions
 
+<!--PHOTO-->
+```{figure} figures/photo_0501.jpg
+:alt: A home weather station with wind cups and a rain collector
+:width: 60%
+:align: center
+
+Photo: Candeadly, CC BY 4.0, via Wikimedia Commons.
+```
+<!--/PHOTO-->
+
+
+
+
+
 Continuity says that a function has no sudden jumps or wild oscillations at a point: if the input changes a little, the output changes a little. Using the limits of Chapter 4, the definition is short: the limit at $c$ equals the value at $c$. This section states the definition, gives an equivalent test with sequences, and works through examples that are continuous everywhere, nowhere, or only at some points.
 
 ## 5.1.0 Objectives

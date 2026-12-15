@@ -1,5 +1,19 @@
 # 4.1 · Limits of Functions
 
+<!--PHOTO-->
+```{figure} figures/photo_0401.jpg
+:alt: Sensors of an automated weather observing station against a blue sky
+:width: 53%
+:align: center
+
+Photo: Famartin, CC BY-SA 4.0, via Wikimedia Commons.
+```
+<!--/PHOTO-->
+
+
+
+
+
 To say "$f(x)$ approaches $L$ as $x$ approaches $c$" we need two things: points of the domain that come arbitrarily close to $c$, and a way to measure "close." The first is the idea of a **cluster point**. The second is the $\varepsilon$–$\delta$ definition, the function version of $\varepsilon$–$K$. This section states both, proves that the definition agrees with a test using sequences, and uses that test to show when a limit does not exist.
 
 ## 4.1.0 Objectives

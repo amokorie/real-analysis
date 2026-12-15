@@ -1,5 +1,19 @@
 # 1.3 · Finite and Infinite Sets
 
+<!--PHOTO-->
+```{figure} figures/photo_0103.jpg
+:alt: Wooden library card catalog drawers with one drawer pulled open
+:width: 47%
+:align: center
+
+Photo: Dr. Marcus Gossler, CC BY-SA 3.0, via Wikimedia Commons.
+```
+<!--/PHOTO-->
+
+
+
+
+
 How many elements does a set have? For a data table the answer is a number: the CDC single-race table of Section 1.1 has 48 keys. For $\N$, $\Z$, $\Q$ and $\R$ the question is subtler. The tool that answers it is the bijection from Section 1.1. Two sets have the same size exactly when their elements can be matched one-to-one. With that single idea we will show that $\N$, the even numbers, $\N \times \N$ and $\Q$ all have the same size, while the collection of all subsets of $\N$ is strictly larger.
 
 ## 1.3.0 Objectives

@@ -1,5 +1,19 @@
 # 5.5 · Continuity and Gauges
 
+<!--PHOTO-->
+```{figure} figures/photo_0505.jpg
+:alt: Drawing of rain falling into a rain gauge
+:width: 30%
+:align: center
+
+Photo: Cleonard1973, CC BY-SA 4.0, via Wikimedia Commons.
+```
+<!--/PHOTO-->
+
+
+
+
+
 Uniform continuity uses one $\delta$ for the whole interval. Continuity at each point gives a $\delta(x)$ that varies from point to point. A **gauge** is simply such a positive function $\delta(x)$, and the main result of this section says that for any gauge on $[a, b]$ there is a partition of $[a, b]$ whose pieces are each "small enough" for their own tag. This gives a second route to the theorems of Sections 5.3 and 5.4, and it is the starting point of the generalized Riemann integral studied in later courses.
 
 ## 5.5.0 Objectives

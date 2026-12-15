@@ -1,5 +1,19 @@
 # 4.3 · Some Extensions of the Limit Concept
 
+<!--PHOTO-->
+```{figure} figures/photo_0403.jpg
+:alt: A red shelf price tag that says prices dropped
+:width: 53%
+:align: center
+
+Photo: Maksym Kozlenko, CC BY-SA 4.0, via Wikimedia Commons.
+```
+<!--/PHOTO-->
+
+
+
+
+
 The definition of $\lim_{x \to c} f(x)$ uses points on both sides of $c$ and a finite target $L$. Three extensions cover the cases this leaves out: approaching $c$ from one side only, function values that grow without bound, and $x$ itself growing without bound. Each is a small change to the $\varepsilon$–$\delta$ definition. Together they describe jumps in step functions, vertical asymptotes, and long-run behaviour of models.
 
 ## 4.3.0 Objectives

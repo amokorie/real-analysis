@@ -1,5 +1,19 @@
 # 5.3 · Continuous Functions on Intervals
 
+<!--PHOTO-->
+```{figure} figures/photo_0503.jpg
+:alt: Fountains in Centennial Olympic Park with the Atlanta skyline behind
+:width: 60%
+:align: center
+
+Photo: Scott Ehardt, public domain, via Wikimedia Commons.
+```
+<!--/PHOTO-->
+
+
+
+
+
 This section proves the theorems that make continuity useful. On a closed bounded interval $[a, b]$, a continuous function is bounded, it attains a largest and a smallest value, and it takes every value between any two of its values. The last fact gives the bisection method, which finds roots with a guaranteed error bound. Every one of these proofs uses the completeness of $\R$, through Bolzano–Weierstrass or nested intervals.
 
 ## 5.3.0 Objectives

@@ -1,5 +1,19 @@
 # 2.2 · Absolute Value and the Real Line
 
+<!--PHOTO-->
+```{figure} figures/photo_0202.jpg
+:alt: A weather forecast map with temperature icons for each region
+:width: 60%
+:align: center
+
+Photo: Japan Meteorological Agency (気象庁), CC BY 4.0, via Wikimedia Commons.
+```
+<!--/PHOTO-->
+
+
+
+
+
 Order tells us which of two numbers is larger. Analysis also needs to know *how far apart* they are. The absolute value turns order into distance, and its main property, the Triangle Inequality, is the most used inequality in this course. Almost every convergence proof in Chapters 3–5 ends with a chain of triangle inequalities.
 
 ## 2.2.0 Objectives

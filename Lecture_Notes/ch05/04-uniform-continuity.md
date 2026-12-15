@@ -1,5 +1,19 @@
 # 5.4 · Uniform Continuity
 
+<!--PHOTO-->
+```{figure} figures/photo_0504.jpg
+:alt: An anemometer measuring wind speed
+:width: 36%
+:align: center
+
+Photo: Stefan Kühn, CC BY 3.0, via Wikimedia Commons.
+```
+<!--/PHOTO-->
+
+
+
+
+
 In Section 5.1, the $\delta$ that keeps a temperature curve within $1^\circ$C changed a lot from day to day. Sometimes that does not matter, and sometimes it does: a single tolerance for timing errors, a single grid spacing for a computation, or a single sampling rate for a sensor needs one $\delta$ that works *everywhere*. That is **uniform continuity**. This section defines it, shows that it can fail for continuous functions on open or unbounded intervals, and proves that it always holds on closed bounded intervals.
 
 ## 5.4.0 Objectives

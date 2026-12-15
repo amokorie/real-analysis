@@ -1,5 +1,19 @@
 # 2.1 · The Algebraic and Order Properties of $\R$
 
+<!--PHOTO-->
+```{figure} figures/photo_0201.jpg
+:alt: Drawing of Celsius and Fahrenheit thermometers side by side marking the boiling and freezing points of water
+:width: 30%
+:align: center
+
+Photo: Pearson Scott Foresman, public domain, via Wikimedia Commons.
+```
+<!--/PHOTO-->
+
+
+
+
+
 What does it take to *prove* that $1 > 0$, or that multiplying an inequality by a negative number reverses it? In this course nothing about $\R$ is assumed except a short list of basic properties, the axioms. Everything else, including familiar facts from algebra, must be derived from them. This section states the algebraic and order axioms and derives the working rules for equations and inequalities that the rest of the course uses constantly.
 
 ## 2.1.0 Objectives

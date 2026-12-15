@@ -1,5 +1,19 @@
 # 4.2 · Limit Theorems
 
+<!--PHOTO-->
+```{figure} figures/photo_0402.jpg
+:alt: Piedmont Park lake with the Atlanta skyline behind the trees
+:width: 53%
+:align: center
+
+Photo: public domain, via Wikimedia Commons.
+```
+<!--/PHOTO-->
+
+
+
+
+
 The limit theorems for sequences (Section 3.2) have direct analogues for functions, and the sequential criterion of Section 4.1 lets us prove most of them in one line each. With them, limits of polynomials, rational functions and combinations of known limits follow without new $\varepsilon$–$\delta$ work. The Squeeze Theorem handles the important trigonometric limit $\lim_{x \to 0} \frac{\sin x}{x} = 1$.
 
 ## 4.2.0 Objectives

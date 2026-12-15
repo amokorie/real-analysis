@@ -1,5 +1,19 @@
 # 3.4 · Subsequences and the Bolzano–Weierstrass Theorem
 
+<!--PHOTO-->
+```{figure} figures/photo_0304.jpg
+:alt: The same tree in winter, spring, autumn and summer
+:width: 53%
+:align: center
+
+Photo: jois, CC BY-SA 4.0, via Wikimedia Commons.
+```
+<!--/PHOTO-->
+
+
+
+
+
 Daily temperatures go up and down with the seasons and never settle to a limit. Yet if we look only at July 15 of each year, or only at January 15, we see two different, much steadier sequences. Picking out terms like this produces a **subsequence**. This section shows that subsequences detect divergence, that every sequence contains a monotone subsequence, and that every *bounded* sequence has a convergent subsequence: the Bolzano–Weierstrass Theorem.
 
 ## 3.4.0 Objectives

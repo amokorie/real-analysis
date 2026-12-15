@@ -1,5 +1,19 @@
 # 5.2 · Combinations of Continuous Functions
 
+<!--PHOTO-->
+```{figure} figures/photo_0502.jpg
+:alt: A window air-conditioning unit
+:width: 59%
+:align: center
+
+Photo: Infrogmation of New Orleans, CC BY-SA 4.0, via Wikimedia Commons.
+```
+<!--/PHOTO-->
+
+
+
+
+
 Most models are assembled from simple pieces: constants, powers, exponentials, sines, absolute values, maxima. This section proves that continuity survives the ways pieces are assembled: sums, products, quotients, and composition. Once these rules are in place, the continuity of a complicated model follows from the continuity of its parts, with no new $\varepsilon$–$\delta$ work.
 
 ## 5.2.0 Objectives

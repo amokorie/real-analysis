@@ -1,5 +1,19 @@
 # 3.5 · The Cauchy Criterion
 
+<!--PHOTO-->
+```{figure} figures/photo_0305.jpg
+:alt: A shopper pushing a cart full of fresh vegetables at a market
+:width: 60%
+:align: center
+
+Photo: Wilfredo Rodríguez (Wilfredor), CC0, via Wikimedia Commons.
+```
+<!--/PHOTO-->
+
+
+
+
+
 The Monotone Convergence Theorem proves convergence only for monotone sequences. The Cauchy Criterion works for every sequence, and, like the Monotone Convergence Theorem, it does not need the limit in advance. It replaces "the terms get close to $x$" with "the terms get close to *each other*." This is the test an algorithm can actually run, because the limit is usually unknown.
 
 ## 3.5.0 Objectives

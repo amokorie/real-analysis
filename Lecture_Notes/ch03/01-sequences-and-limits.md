@@ -1,5 +1,19 @@
 # 3.1 · Sequences and Their Limits
 
+<!--PHOTO-->
+```{figure} figures/photo_0301.jpg
+:alt: A smiling mother lifting her baby
+:width: 60%
+:align: center
+
+Photo: tabakpolska, CC0, via Wikimedia Commons.
+```
+<!--/PHOTO-->
+
+
+
+
+
 "The infant mortality rate is leveling off near 5.5 deaths per 1,000 births." Statements like this are about where a sequence is heading. This section makes "heading toward $x$" precise. The definition of a limit uses two quantifiers, "for every $\varepsilon$" and "there exists $K$." Reading, writing and using that definition is the central skill of the course.
 
 ## 3.1.0 Objectives

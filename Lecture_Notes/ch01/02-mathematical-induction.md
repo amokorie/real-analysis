@@ -1,5 +1,19 @@
 # 1.2 · Mathematical Induction
 
+<!--PHOTO-->
+```{figure} figures/photo_0102.jpg
+:alt: A row of dominoes falling one after another
+:width: 60%
+:align: center
+
+Photo: Kurt:S, CC BY 2.0, via Wikimedia Commons.
+```
+<!--/PHOTO-->
+
+
+
+
+
 Many statements in analysis say that something holds *for every natural number*: a formula for a sum, an inequality between two sequences, a bound on a recursively defined quantity. Checking such a statement for $n = 1, 2, \dots, 1000$ is evidence, never proof, because infinitely many cases remain. Mathematical induction proves all of them at once by proving two finite things: a starting case, and a rule that passes truth from each case to the next.
 
 ## 1.2.0 Objectives

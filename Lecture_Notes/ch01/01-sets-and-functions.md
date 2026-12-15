@@ -1,5 +1,19 @@
 # 1.1 · Sets and Functions
 
+<!--PHOTO-->
+```{figure} figures/photo_0101.jpg
+:alt: A newborn baby held by gloved hands seconds after birth
+:width: 59%
+:align: center
+
+Photo: Ernest F, CC BY-SA 3.0, via Wikimedia Commons.
+```
+<!--/PHOTO-->
+
+
+
+
+
 Almost every statement in this course is a statement about sets or functions. "The sequence converges" means a certain set of indices is eventually everything. "The function is continuous" means inverse images of small intervals contain small intervals. This section fixes the vocabulary and, just as important, shows how to *prove* things about sets and functions using nothing but their definitions.
 
 ## 1.1.0 Objectives

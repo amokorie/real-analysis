@@ -1,5 +1,19 @@
 # 2.3 · The Completeness Property of $\R$
 
+<!--PHOTO-->
+```{figure} figures/photo_0203.jpg
+:alt: A digital weather display reading 39.5 degrees Celsius
+:width: 30%
+:align: center
+
+Photo: Tangopaso, public domain, via Wikimedia Commons.
+```
+<!--/PHOTO-->
+
+
+
+
+
 $\Q$ and $\R$ satisfy the same algebraic and order axioms, so those axioms cannot explain why $\sqrt 2$ exists in $\R$ but not in $\Q$. The missing ingredient is **completeness**: every nonempty set of real numbers that is bounded above has a *least* upper bound. This one property is behind the existence of limits, the Intermediate Value Theorem, the Extreme Value Theorem, and much of what follows.
 
 ## 2.3.0 Objectives
